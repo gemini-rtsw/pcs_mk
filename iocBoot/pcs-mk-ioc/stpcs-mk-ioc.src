@@ -1,0 +1,16 @@
+$(LINUX_ONLY)#!${INSTALL}/bin/${ARCH}/pcs-mk-ioc
+
+cd ${INSTALL}
+
+## Register all support components
+dbLoadDatabase("dbd/pcs-mk-ioc.dbd")
+pcs_mk_ioc_registerRecordDeviceDriver(pdbbase)
+
+## Load record instances
+#dbLoadTemplate("db/pcs-mk-ioc.substitutions")
+#dbLoadRecords("db/pcs-mk-ioc.db", "user=rrojas")
+
+iocInit
+
+## Start any sequence programs
+#seq(sncxxx, "user=rrojas")
