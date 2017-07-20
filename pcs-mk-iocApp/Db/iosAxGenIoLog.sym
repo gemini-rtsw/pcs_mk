@@ -1,0 +1,15 @@
+[symbol2]
+bbox 32 0 288 256
+uniq 39
+[tools]
+[attributes]
+p 128 46 100 0 -1 seta:box $(box)
+p 128 14 100 0 -1 setb:type $(type)
+[layers]
+<symbol>
+l 100 0 0 64 144 Fast Data Logging
+l 100 0 0 80 96 iosAxGenIoLog
+l 100 1 0 160 208 Axial
+l 100 0 0 96 176 General I/O
+r 0 32 256 288 0
+[comments]

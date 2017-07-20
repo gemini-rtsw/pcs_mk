@@ -1,0 +1,12 @@
+[symbol2]
+bbox -128 0 192 288
+uniq 67
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 200 0 0 -48 160 Sensors
+l 200 0 0 -64 224 Position
+l 100 0 0 -80 32 iosPositionSensors
+r 0 -128 0 192 288
+[comments]

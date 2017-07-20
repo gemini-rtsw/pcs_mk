@@ -1,0 +1,19 @@
+[symbol2]
+bbox -32 0 288 256
+port 64 32 100 1792 SLNK symbol 1 -32 32 0
+uniq 39
+[tools]
+[attributes]
+p 144 48 100 0 -1 seta:box $(box)
+p 144 14 100 0 -1 setb:type $(type)
+[layers]
+<symbol>
+l 100 0 0 80 80 iosAxGenIoBin
+l 100 0 0 128 144 Binary
+l 100 0 0 96 176 General I/O
+l 100 1 0 160 208 Axial
+r 0 32 256 288 0
+v 0 -32 32
+32 32
+_
+[comments]

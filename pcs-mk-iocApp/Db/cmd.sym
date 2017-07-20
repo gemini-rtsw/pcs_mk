@@ -1,0 +1,11 @@
+[symbol2]
+bbox -1344 -160 1344 160
+uniq 10
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 300 1 0 0 -96 cmd
+l 500 1 0 32 0 PCS Command Interface
+r 0 -1344 -160 1344 160
+[comments]

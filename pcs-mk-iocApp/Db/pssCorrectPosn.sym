@@ -1,0 +1,60 @@
+[symbol2]
+bbox 32 672 560 1152
+port 160 960 100 1792 P1_IN symbol 1 32 960 0
+port 160 928 100 1792 P2_IN symbol 1 32 928 0
+port 160 896 100 1792 P3_IN symbol 1 32 896 0
+port 160 864 100 1792 P4_IN symbol 1 32 864 0
+port 160 832 100 1792 P5_IN symbol 1 32 832 0
+port 160 800 100 1792 P6_IN symbol 1 32 800 0
+port 448 960 100 1792 P1_OUT symbol 2 560 960 0
+port 448 928 100 1792 P2_OUT symbol 2 560 928 0
+port 448 896 100 1792 P3_OUT symbol 2 560 896 0
+port 448 864 100 1792 P4_OUT symbol 2 560 864 0
+port 448 832 100 1792 P5_OUT symbol 2 560 832 0
+port 448 800 100 1792 P6_OUT symbol 2 560 800 0
+uniq 10
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 304 1120 pssCorrectPosn
+l 200 0 0 144 1056 Convert Sensor
+l 200 0 0 208 1008 readings
+r 0 96 1152 496 672
+v 0 32 960
+96 960
+_
+v 0 32 928
+96 928
+_
+v 0 32 896
+96 896
+_
+v 0 32 864
+96 864
+_
+v 0 32 832
+96 832
+_
+v 0 32 800
+96 800
+_
+v 0 496 960
+560 960
+_
+v 0 496 928
+560 928
+_
+v 0 496 896
+560 896
+_
+v 0 496 864
+560 864
+_
+v 0 496 832
+560 832
+_
+v 0 496 800
+560 800
+_
+[comments]

@@ -1,0 +1,44 @@
+[symbol2]
+bbox 352 576 832 864
+port 464 640 100 1792 Demand4 symbol 1 352 640 0
+port 464 672 100 1792 Demand3 symbol 1 352 672 0
+port 464 704 100 1792 Demand2 symbol 1 352 704 0
+port 704 672 100 1792 Out3 symbol 2 832 672 0
+port 704 640 100 1792 Out4 symbol 2 832 640 0
+port 464 736 100 1792 Demand1 symbol 1 352 736 0
+port 704 736 100 1792 Out1 symbol 2 832 736 0
+port 704 704 100 1792 Out2 symbol 2 832 704 0
+uniq 12
+[tools]
+[attributes]
+p 464 592 100 0 1 seta:subsys name
+[layers]
+<symbol>
+l 150 0 0 480 784 GIS Interlock
+l 100 0 0 576 832 cmdGisInterlock
+r 0 416 576 768 864
+v 0 352 640
+416 640
+_
+v 0 352 672
+416 672
+_
+v 0 352 704
+416 704
+_
+v 0 768 672
+832 672
+_
+v 0 768 640
+832 640
+_
+v 0 352 736
+416 736
+_
+v 0 768 736
+832 736
+_
+v 0 768 704
+832 704
+_
+[comments]

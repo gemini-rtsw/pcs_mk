@@ -12,12 +12,21 @@ vpath %.db $(SYS_DB_PATHS)
 # Create and install (or just install) into <top>/db
 # databases, templates, substitutions like this
 # DB += xxx.db
+DB += M1.db
+DB += sadtop.db
+DB += iocAdminRTEMS.db
 
 include $(TOP)/configure/RULES
 #----------------------------------------
 #  ADD RULES AFTER THIS LINE
 $(COMMON_DIR)/%.db: %.db
 	cp $< $@
+	
+install: 
+	@if [ ! -f $(TOP)/db/m1.db ] ; then ../../../bin/linux-x86_64/addr_conv ../../../db/M1.db ; fi
+	
+
+.PHONY: install
 
 clean::
 	$(RM) *.dat *.bak

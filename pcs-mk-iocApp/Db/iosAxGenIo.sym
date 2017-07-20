@@ -1,0 +1,14 @@
+[symbol2]
+bbox 32 160 288 416
+uniq 40
+[tools]
+[attributes]
+p 112 208 100 0 -1 seta:box $(group)
+p 112 174 100 0 -1 setb:type ANB
+[layers]
+<symbol>
+l 100 0 0 96 288 iosAxGenIo
+l 100 0 0 96 320 General IO
+l 120 1 0 160 352 Axial Node
+r 0 32 416 288 160
+[comments]

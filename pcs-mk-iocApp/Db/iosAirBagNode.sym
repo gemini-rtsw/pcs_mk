@@ -1,0 +1,13 @@
+[symbol2]
+bbox -192 -64 128 64
+port 112 0 100 512 sensor symbol 2 128 0 0
+uniq 63
+[tools]
+[attributes]
+p -176 -48 100 0 -1 seta:box 04
+[layers]
+<symbol>
+l 100 1 0 -32 32 Air Bag demand and sensor
+l 100 2 0 112 -48 iosAirBagNode
+r 0 -192 -64 128 64
+[comments]

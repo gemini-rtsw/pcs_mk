@@ -1,0 +1,14 @@
+[symbol2]
+bbox -128 -96 192 288
+uniq 67
+[tools]
+[attributes]
+p 0 -66 100 0 -1 seta:box 999
+[layers]
+<symbol>
+l 100 0 0 -48 32 iosPreloadPnuIo
+l 220 0 0 -80 96 Pnuematics
+l 220 0 0 -64 160 Preload
+l 250 1 0 32 224 Axial
+r 0 -128 288 192 -96
+[comments]

@@ -1,0 +1,138 @@
+[schematic2]
+uniq 34
+[tools]
+[detail]
+w 1026 3856 100 0 n#33 ebis.ebis#30.VAL 896 3648 1024 3648 1024 4016 1216 4016 ecalcs.ecalcs#3.SDIS
+w 1026 3504 100 0 n#33 junction 1024 3648 1024 3312 1216 3312 ecalcs.ecalcs#13.SDIS
+w 1026 3000 100 0 n#33 junction 1024 3312 1024 2640 1216 2640 ecalcs.ecalcs#26.SDIS
+w 592 3634 100 0 n#32 hwin.hwin#31.in 592 3632 640 3632 ebis.ebis#30.SDIS
+w 2398 3154 100 0 n#27 hwin.hwin#28.in 2368 3152 2464 3152 eais.eais#29.INP
+w 1966 2834 100 0 n#21 eaos.eaos#23.OUT 1952 2832 2016 2832 hwout.hwout#22.outp
+w 1622 2866 100 0 n#20 ecalcs.ecalcs#26.FLNK 1504 2896 1584 2896 1584 2864 1696 2864 eaos.eaos#23.SLNK
+w 1622 3538 100 0 n#19 ecalcs.ecalcs#13.FLNK 1504 3568 1584 3568 1584 3536 1696 3536 eaos.eaos#16.SLNK
+w 1966 3506 100 0 n#18 eaos.eaos#16.OUT 1952 3504 2016 3504 hwout.hwout#17.outp
+w 2398 3826 100 0 n#12 hwin.hwin#11.in 2368 3824 2464 3824 eais.eais#10.INP
+w 1622 4242 100 0 n#9 ecalcs.ecalcs#3.FLNK 1504 4272 1584 4272 1584 4240 1696 4240 eaos.eaos#6.SLNK
+w 1966 4210 100 0 n#8 eaos.eaos#6.OUT 1952 4208 2016 4208 hwout.hwout#7.outp
+w 2398 4530 100 0 n#2 hwin.hwin#1.in 2368 4528 2464 4528 eais.eais#0.INP
+s 2848 2464 100 0 File: cssAccelerometers.sch
+s 2624 2464 100 0 John Maclean
+s 2624 2400 100 0 RGO Cambridge
+[cell use]
+use hwin 2200 4488 100 0 hwin#1
+xform 0 2272 4528
+p 1920 4510 100 0 -1 val(in):$(top)ANB101:SpareAi2
+use hwin 2200 3784 100 0 hwin#11
+xform 0 2272 3824
+p 1920 3806 100 0 -1 val(in):$(top)ANB102:SpareAi2
+use hwin 2200 3112 100 0 hwin#28
+xform 0 2272 3152
+p 1920 3134 100 0 -1 val(in):$(top)ANB103:SpareAi2
+use hwin 424 3592 100 0 hwin#31
+xform 0 496 3632
+p 240 3614 100 0 -1 val(in):$(top)simFull
+use ebis 664 3592 100 0 ebis#30
+xform 0 768 3664
+p 720 3566 100 0 1 DISV:0
+p 720 3502 100 0 1 ONAM:Enable
+p 720 3534 100 0 1 ZNAM:disabled
+p 752 3584 100 1024 1 name:$(top)css:accelSimEnable
+use eais 2488 4424 100 0 eais#0
+xform 0 2592 4496
+p 2528 4286 100 0 1 EGU:G
+p 2816 4254 100 0 1 HHSV:MAJOR
+p 2528 4222 100 0 1 HIGH:2
+p 2528 4254 100 0 1 HIHI:3
+p 2528 4126 100 0 1 HOPR:5
+p 2816 4222 100 0 1 HSV:MINOR
+p 2528 4350 100 0 1 LINR:NO CONVERSION
+p 2816 4158 100 0 1 LLSV:MAJOR
+p 2528 4158 100 0 1 LOLO:-3
+p 2528 4094 100 0 1 LOPR:-5
+p 2528 4190 100 0 1 LOW:-2
+p 2816 4190 100 0 1 LSV:MINOR
+p 2528 4318 100 0 1 PREC:3
+p 2528 4382 100 0 1 SCAN:.2 second
+p 2528 4062 100 0 1 SIML:$(top)simFull
+p 2528 4030 100 0 1 SIOL:$(top)css:accelSimX
+p 2576 4416 100 1024 1 name:$(top)css:accelX
+use eais 2488 3720 100 0 eais#10
+xform 0 2592 3792
+p 2528 3582 100 0 1 EGU:G
+p 2816 3550 100 0 1 HHSV:MAJOR
+p 2528 3518 100 0 1 HIGH:2
+p 2528 3550 100 0 1 HIHI:3
+p 2528 3422 100 0 1 HOPR:5
+p 2816 3518 100 0 1 HSV:MINOR
+p 2528 3646 100 0 1 LINR:NO CONVERSION
+p 2816 3454 100 0 1 LLSV:MAJOR
+p 2528 3454 100 0 1 LOLO:-3
+p 2528 3390 100 0 1 LOPR:-5
+p 2528 3486 100 0 1 LOW:-2
+p 2816 3486 100 0 1 LSV:MINOR
+p 2528 3614 100 0 1 PREC:3
+p 2528 3678 100 0 1 SCAN:.2 second
+p 2528 3358 100 0 1 SIML:$(top)simFull
+p 2528 3326 100 0 1 SIOL:$(top)css:accelSimY
+p 2576 3712 100 1024 1 name:$(top)css:accelY
+use eais 2488 3048 100 0 eais#29
+xform 0 2592 3120
+p 2528 2910 100 0 1 EGU:G
+p 2816 2878 100 0 1 HHSV:MAJOR
+p 2528 2846 100 0 1 HIGH:2
+p 2528 2878 100 0 1 HIHI:3
+p 2528 2750 100 0 1 HOPR:5
+p 2816 2846 100 0 1 HSV:MINOR
+p 2528 2974 100 0 1 LINR:NO CONVERSION
+p 2816 2782 100 0 1 LLSV:MAJOR
+p 2528 2782 100 0 1 LOLO:-3
+p 2528 2718 100 0 1 LOPR:-5
+p 2528 2814 100 0 1 LOW:-2
+p 2816 2814 100 0 1 LSV:MINOR
+p 2528 2942 100 0 1 PREC:3
+p 2528 3006 100 0 1 SCAN:.2 second
+p 2528 2686 100 0 1 SIML:$(top)simFull
+p 2528 2654 100 0 1 SIOL:$(top)css:accelSimZ
+p 2576 3040 100 1024 1 name:$(top)css:accelZ
+use ecalcs 1240 3960 100 0 ecalcs#3
+xform 0 1360 4224
+p 1280 3870 100 0 1 CALC:RNDM*10-5
+p 1280 3838 100 0 1 DISV:0
+p 1280 3934 100 0 1 EGU:G
+p 1280 3902 100 0 1 SCAN:1 second
+p 1328 3952 100 1024 1 name:$(top)css:accelSimX
+use ecalcs 1240 3256 100 0 ecalcs#13
+xform 0 1360 3520
+p 1280 3166 100 0 1 CALC:RNDM*10-5
+p 1280 3134 100 0 1 DISV:0
+p 1280 3230 100 0 1 EGU:G
+p 1280 3198 100 0 1 SCAN:1 second
+p 1328 3248 100 1024 1 name:$(top)css:accelSimY
+use ecalcs 1240 2584 100 0 ecalcs#26
+xform 0 1360 2848
+p 1280 2494 100 0 1 CALC:RNDM*10-5
+p 1280 2462 100 0 1 DISV:0
+p 1280 2558 100 0 1 EGU:G
+p 1280 2526 100 0 1 SCAN:1 second
+p 1328 2576 100 1024 1 name:$(top)css:accelSimZ
+use eaos 1720 4152 100 0 eaos#6
+xform 0 1824 4240
+p 1824 4144 100 1024 1 name:$(top)css:accelSimProcX
+use eaos 1720 3448 100 0 eaos#16
+xform 0 1824 3536
+p 1824 3440 100 1024 1 name:$(top)css:accelSimProcY
+use eaos 1720 2776 100 0 eaos#23
+xform 0 1824 2864
+p 1824 2768 100 1024 1 name:$(top)css:accelSimProcZ
+use hwout 2040 4168 100 0 hwout#7
+xform 0 2112 4208
+p 2224 4190 100 0 -1 val(outp):$(top)css:accelX.PROC
+use hwout 2040 3464 100 0 hwout#17
+xform 0 2112 3504
+p 2224 3486 100 0 -1 val(outp):$(top)css:accelY.PROC
+use hwout 2040 2792 100 0 hwout#22
+xform 0 2112 2832
+p 2224 2814 100 0 -1 val(outp):$(top)css:accelZ.PROC
+use bc200tr 32 2184 -100 0 frame
+xform 0 1712 3488
+[comments]

@@ -1,0 +1,32 @@
+[symbol2]
+bbox -64 480 544 736
+port 448 544 100 1792 SLNK symbol 2 544 544 0
+port 80 608 100 1792 -limitIn symbol 1 -64 608 0
+port 80 640 100 1792 +limitIn symbol 1 -64 640 0
+port 400 640 100 1792 EncRatioOut symbol 2 544 640 0
+port 80 544 100 1792 UpdateIn symbol 1 -64 544 0
+uniq 0
+[tools]
+[attributes]
+p 32 494 100 0 1 set:mot Mn
+[layers]
+<symbol>
+l 100 0 0 368 704 pssMcbIni
+l 200 0 0 32 672 Motor Parameters
+r 0 0 736 480 480
+v 0 480 544
+544 544
+_
+v 0 -64 608
+0 608
+_
+v 0 -64 640
+0 640
+_
+v 0 480 640
+544 640
+_
+v 0 -64 544
+0 544
+_
+[comments]

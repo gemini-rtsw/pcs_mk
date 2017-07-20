@@ -1,0 +1,56 @@
+[symbol2]
+bbox -224 320 224 864
+port 96 672 100 1792 motMvgFLNK symbol 2 224 672 0
+port 112 416 100 1792 LoLimit symbol 2 224 416 0
+port 112 448 100 1792 HiLimit symbol 2 224 448 0
+port 96 576 100 1792 posnError symbol 2 224 576 0
+port 128 640 100 1792 posn symbol 2 224 640 0
+port 112 704 100 1792 motMvg symbol 2 224 704 0
+port -80 576 100 1792 MotStopIn symbol 1 -224 576 0
+port -96 640 100 1792 MotDmdIn symbol 1 -224 640 0
+port -96 512 100 1792 MotSlink symbol 1 -224 512 0
+port 96 512 100 1792 MotFlink symbol 2 224 512 0
+port -112 448 100 1792 OIF symbol 1 -224 448 0
+uniq 1
+[tools]
+[attributes]
+p -144 350 100 0 1 set:mot Mn
+[layers]
+<symbol>
+l 100 0 0 48 832 pssMcbMot
+l 200 0 0 -144 768 Motor Control
+r 0 -160 864 160 320
+v 0 160 672
+224 672
+_
+v 0 160 416
+224 416
+_
+v 0 160 448
+224 448
+_
+v 0 160 576
+224 576
+_
+v 0 160 640
+224 640
+_
+v 0 160 704
+224 704
+_
+v 0 -224 576
+-160 576
+_
+v 0 -224 640
+-160 640
+_
+v 0 -224 512
+-160 512
+_
+v 0 160 512
+224 512
+_
+v 0 -224 448
+-160 448
+_
+[comments]

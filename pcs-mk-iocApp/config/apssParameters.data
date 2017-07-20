@@ -1,0 +1,323 @@
+#
+# This is a pvload parameter definition file, containing initialisation
+# data for the Gemini PCS Air Pressure Support Subsystem.
+#
+# $Id: apssParameters.data,v 1.4 2004/01/19 19:48:37 gemvx Exp $
+#
+
+# System Parameters
+float $(top)apss:bagArea	= 489186;	# Air-bag area (cm^2)
+float $(top)apss:mirrorWeight	= 224304;	# Mirror weight (N)
+#float $(top)apss:mirrorWeight	= 202400;	# NFM Dummy Mirror weight (N)
+float $(top)apss:loadRatio	= 0.20; 	# 20%
+
+long $(top)apssPressure.G	= 6;		# Number of pressure sensors
+
+# Air-bag Control Loop
+float $(top)apss:Pairbag.E	= 0.01;		# Kp Load Cell (proportional)
+float $(top)apss:Pairbag.F	= 0.2;		# Ki Load Cell (integral)
+float $(top)apss:Pairbag.H	= 0.3445;	# Manual demand (N/cm^2)
+float $(top)apss:Pairbag.I	= 2.0;		# Max +ve demand increase/sec
+float $(top)apss:Pairbag.J	= 1.0;  	# Kc Zenith Angle (const scheme)
+float $(top)apss:Pairbag.K	= 0.01; 	# Kp Zenith Angle (proportional)
+float $(top)apss:Pairbag.L	= 0.2;  	# Ki Zenith Angle (integral)
+float $(top)apss:Pairbag.HIHI	= 0.450;	# Max pressure demand (N/cm^2)
+float $(top)apss:Pairbag.LOLO	= -0.212; 	# Deflate pressure (N/cm^2)
+						# (was -0.138)
+
+float $(top)apss:demand.DRVH	= 0.603;	# Max output N/cm^2 (= 0.875psi)
+float $(top)apss:demand.DRVL	= -0.212;	# Min output N/cm^2 (= 0.0psi)
+
+###############################################################
+# Output Demand limits and conversions
+###############################################################
+# Using external pressure sensors
+
+float $(top)PNB004:PnuDemand.EGUF = 2.708;	# Conversion high (N/cm^2)
+float $(top)PNB004:PnuDemand.EGUL = -0.212;	# Conversion low (N/cm^2)
+float $(top)PNB004:PnuDemand.DRVH = 0.603;	# Max output N/cm^2 (= 0.875psi)
+float $(top)PNB004:PnuDemand.DRVL = -0.212;	# Zero output (valves off)
+float $(top)PNB004:PnuDemand.HIGH = 0.37;	# Warning level
+float $(top)PNB004:PnuDemand.HIHI = 0.4;	# Alarm level
+float $(top)PNB004:PnuDemand.HOPR = 0.5;	# Operator limit
+string $(top)PNB004:PnuDemand.LINR = "LINEAR";	# Tempoarily in this file
+float $(top)PNB004:JocPressure.EGUF = 2.28;	# Pressure feedback Conversion
+float $(top)PNB004:JocPressure.EGUL = -2.68;	# Pressure feedback Conversion
+float $(top)PNB004:JocPressure.HOPR = 0.73;	# High display limit
+float $(top)PNB004:JocPressure.LOPR = -0.2;	# Low display limit
+string $(top)PNB004:binIn1.ZNAM    = "On";	# Over travel interlock status
+string $(top)PNB004:binIn1.ONAM    = "Off";	# Over travel interlock status
+string $(top)PNB004:binIn1.OSV    = "MAJOR";	# No power to valve
+
+float $(top)PNB009:PnuDemand.EGUF = 2.708;     # Conversion high (N/cm^2)
+float $(top)PNB009:PnuDemand.EGUL = -0.212;    # Conversion low (N/cm^2)
+float $(top)PNB009:PnuDemand.DRVH = 0.603;	# Max output N/cm^2 (= 0.875psi)
+float $(top)PNB009:PnuDemand.DRVL = -0.212;	# Zero output (valves off)
+float $(top)PNB009:PnuDemand.HIGH = 0.37;	# Warning level
+float $(top)PNB009:PnuDemand.HIHI = 0.4;	# Alarm level
+float $(top)PNB009:PnuDemand.HOPR = 0.5;	# Operator limit
+string $(top)PNB009:PnuDemand.LINR = "LINEAR";	# Tempoarily in this file
+float $(top)PNB009:JocPressure.EGUF = 2.28;	# Pressure feedback Conversion
+float $(top)PNB009:JocPressure.EGUL = -2.68;	# Pressure feedback Conversion
+float $(top)PNB009:JocPressure.HOPR = 0.73;	# High display limit
+float $(top)PNB009:JocPressure.LOPR = -0.2;	# Low display limit
+string $(top)PNB009:binIn1.ZNAM    = "On";	# Over travel interlock status
+string $(top)PNB009:binIn1.ONAM    = "Off";	# Over travel interlock status
+string $(top)PNB009:binIn1.OSV    = "MAJOR";	# No power to valve
+
+float $(top)PNB015:PnuDemand.EGUF = 2.708; 	# Conversion high (N/cm^2)
+float $(top)PNB015:PnuDemand.EGUL = -0.212;	# Conversion low (N/cm^2)
+float $(top)PNB015:PnuDemand.DRVH = 0.603;	# Max output N/cm^2 (= 0.875psi)
+float $(top)PNB015:PnuDemand.DRVL = -0.212;	# Zero output (valves off)
+float $(top)PNB015:PnuDemand.HIGH = 0.37;	# Warning level
+float $(top)PNB015:PnuDemand.HIHI = 0.4;	# Alarm level
+float $(top)PNB015:PnuDemand.HOPR = 0.5;	# Operator limit
+string $(top)PNB015:PnuDemand.LINR = "LINEAR";	# Tempoarily in this file
+float $(top)PNB015:JocPressure.EGUF = 2.28;	# Pressure feedback Conversion
+float $(top)PNB015:JocPressure.EGUL = -2.68;	# Pressure feedback Conversion
+float $(top)PNB015:JocPressure.HOPR = 0.73;	# High display limit
+float $(top)PNB015:JocPressure.LOPR = -0.2;	# Low display limit
+string $(top)PNB015:binIn1.ZNAM    = "On";	# Over travel interlock status
+string $(top)PNB015:binIn1.ONAM    = "Off";	# Over travel interlock status
+string $(top)PNB015:binIn1.OSV    = "MAJOR";	# No power to valve
+
+float $(top)PNB022:PnuDemand.EGUF = 2.708;      # Conversion high (N/cm^2)
+float $(top)PNB022:PnuDemand.EGUL = -0.212;     # Conversion low (N/cm^2)
+float $(top)PNB022:PnuDemand.DRVH = 0.603;	# Max output N/cm^2 (= 0.875psi)
+float $(top)PNB022:PnuDemand.DRVL = -0.212;	# Zero output (valves off)
+float $(top)PNB022:PnuDemand.HIGH = 0.37;	# Warning level
+float $(top)PNB022:PnuDemand.HIHI = 0.4;	# Alarm level
+float $(top)PNB022:PnuDemand.HOPR = 0.5;	# Operator limit
+string $(top)PNB022:PnuDemand.LINR = "LINEAR";	# Tempoarily in this file
+float $(top)PNB022:JocPressure.EGUF = 2.28;	# Pressure feedback Conversion
+float $(top)PNB022:JocPressure.EGUL = -2.68;	# Pressure feedback Conversion
+float $(top)PNB022:JocPressure.HOPR = 0.73;	# High display limit
+float $(top)PNB022:JocPressure.LOPR = -0.2;	# Low display limit
+string $(top)PNB022:binIn1.ZNAM    = "On";	# Over travel interlock status
+string $(top)PNB022:binIn1.ONAM    = "Off";	# Over travel interlock status
+string $(top)PNB022:binIn1.OSV    = "MAJOR";	# No power to valve
+
+float $(top)PNB028:PnuDemand.EGUF = 2.708;      # Conversion high (N/cm^2)
+float $(top)PNB028:PnuDemand.EGUL = -0.212;     # Conversion low (N/cm^2)
+float $(top)PNB028:PnuDemand.DRVH = 0.603;	# Max output N/cm^2 (= 0.875psi)
+float $(top)PNB028:PnuDemand.DRVL = -0.212;	# Zero output (valves off)
+float $(top)PNB028:PnuDemand.HIGH = 0.37;	# Warning level
+float $(top)PNB028:PnuDemand.HIHI = 0.4;	# Alarm level
+float $(top)PNB028:PnuDemand.HOPR = 0.5;	# Operator limit
+string $(top)PNB028:PnuDemand.LINR = "LINEAR";	# Tempoarily in this file
+float $(top)PNB028:JocPressure.EGUF = 2.28;	# Pressure feedback Conversion
+float $(top)PNB028:JocPressure.EGUL = -2.68;	# Pressure feedback Conversion
+float $(top)PNB028:JocPressure.HOPR = 0.73;	# High display limit
+float $(top)PNB028:JocPressure.LOPR = -0.2;	# Low display limit
+string $(top)PNB028:binIn1.ZNAM    = "On";	# Over travel interlock status
+string $(top)PNB028:binIn1.ONAM    = "Off";	# Over travel interlock status
+string $(top)PNB028:binIn1.OSV    = "MAJOR";	# No power to valve
+
+float $(top)PNB033:PnuDemand.EGUF = 2.708;      # Conversion high (N/cm^2)
+float $(top)PNB033:PnuDemand.EGUL = -0.212;     # Conversion low (N/cm^2)
+float $(top)PNB033:PnuDemand.DRVH = 0.603;	# Max output N/cm^2 (= 0.875psi)
+float $(top)PNB033:PnuDemand.DRVL = -0.212;	# Zero output (valves off)
+float $(top)PNB033:PnuDemand.HIGH = 0.37;	# Warning level
+float $(top)PNB033:PnuDemand.HIHI = 0.4;	# Alarm level
+float $(top)PNB033:PnuDemand.HOPR = 0.5;	# Operator limit
+string $(top)PNB033:PnuDemand.LINR = "LINEAR";	# Tempoarily in this file
+float $(top)PNB033:JocPressure.EGUF = 2.28;	# Pressure feedback Conversion
+float $(top)PNB033:JocPressure.EGUL = -2.68;	# Pressure feedback Conversion
+float $(top)PNB033:JocPressure.HOPR = 0.73;	# High display limit
+float $(top)PNB033:JocPressure.LOPR = -0.2;	# Low display limit
+string $(top)PNB033:binIn1.ZNAM    = "On";	# Over travel interlock status
+string $(top)PNB033:binIn1.ONAM    = "Off";	# Over travel interlock status
+string $(top)PNB033:binIn1.OSV    = "MAJOR";	# No power to valve
+
+
+###############################################################
+# Pressure Sensor input conversions and limits
+###############################################################
+#
+# AOFF is used to trim out sensor offset. Measure raw sensor 
+# reading (adu) at ambient (atmospheric) pressure and subtract
+# this from 9513 (=0x2529) to get value for AOFF.
+# 9513 is the reading the sensor should ideally give at 
+# ambient pressure (=1V).
+
+string $(top)PNB004:SpareAi1.EGU  = "psig";	 
+string $(top)PNB004:SpareAi1.LINR = "LINEAR";	
+double $(top)PNB004:SpareAi1.EGUF = 1.04;	
+double $(top)PNB004:SpareAi1.EGUL = -1.44;
+double $(top)PNB004:SpareAi1.HOPR = 1.1;
+double $(top)PNB004:SpareAi1.LOPR = 0;
+double $(top)PNB004:SpareAi1.PREC = 3;
+double $(top)PNB004:SpareAi1.HIHI = 1;
+double $(top)PNB004:SpareAi1.HIGH = 0.990;
+double $(top)PNB004:SpareAi1.LOW  = -0.1;
+double $(top)PNB004:SpareAi1.LOLO = -0.1;
+double $(top)PNB004:SpareAi1.AOFF = 28;		
+string $(top)PNB004:SpareAi1.HHSV = "MAJOR";	
+string $(top)PNB004:SpareAi1.HSV  = "MINOR";	
+string $(top)PNB004:SpareAi1.LSV  = "MINOR";	
+string $(top)PNB004:SpareAi1.LLSV = "MAJOR";	
+
+string $(top)PNB009:SpareAi1.EGU  = "psig";	 
+string $(top)PNB009:SpareAi1.LINR = "LINEAR";	
+double $(top)PNB009:SpareAi1.EGUF = 1.04;	
+double $(top)PNB009:SpareAi1.EGUL = -1.44;
+double $(top)PNB009:SpareAi1.HOPR = 1.1;
+double $(top)PNB009:SpareAi1.LOPR = 0;
+double $(top)PNB009:SpareAi1.PREC = 3;
+double $(top)PNB009:SpareAi1.HIHI = 1;
+double $(top)PNB009:SpareAi1.HIGH = 0.990;
+double $(top)PNB009:SpareAi1.LOW  = -0.1;
+double $(top)PNB009:SpareAi1.LOLO = -0.1;
+double $(top)PNB009:SpareAi1.AOFF = -28;	
+string $(top)PNB009:SpareAi1.HHSV = "MAJOR";	
+string $(top)PNB009:SpareAi1.HSV  = "MINOR";	
+string $(top)PNB009:SpareAi1.LSV  = "MINOR";	
+string $(top)PNB009:SpareAi1.LLSV = "MAJOR";	
+
+string $(top)PNB015:SpareAi1.EGU  = "psig";	 
+string $(top)PNB015:SpareAi1.LINR = "LINEAR";	
+double $(top)PNB015:SpareAi1.EGUF = 1.04;	
+double $(top)PNB015:SpareAi1.EGUL = -1.44;
+double $(top)PNB015:SpareAi1.HOPR = 1.1;
+double $(top)PNB015:SpareAi1.LOPR = 0;
+double $(top)PNB015:SpareAi1.PREC = 3;
+double $(top)PNB015:SpareAi1.HIHI = 1;
+double $(top)PNB015:SpareAi1.HIGH = 0.990;
+double $(top)PNB015:SpareAi1.LOW  = -0.1;
+double $(top)PNB015:SpareAi1.LOLO = -0.1;
+double $(top)PNB015:SpareAi1.AOFF = 45;	
+string $(top)PNB015:SpareAi1.HHSV = "MAJOR";	
+string $(top)PNB015:SpareAi1.HSV  = "MINOR";	
+string $(top)PNB015:SpareAi1.LSV  = "MINOR";	
+string $(top)PNB015:SpareAi1.LLSV = "MAJOR";	
+
+string $(top)PNB022:SpareAi1.EGU  = "psig";	 
+string $(top)PNB022:SpareAi1.LINR = "LINEAR";	
+double $(top)PNB022:SpareAi1.EGUF = 1.04;	
+double $(top)PNB022:SpareAi1.EGUL = -1.44;
+double $(top)PNB022:SpareAi1.HOPR = 1.1;
+double $(top)PNB022:SpareAi1.LOPR = 0;
+double $(top)PNB022:SpareAi1.PREC = 3;
+double $(top)PNB022:SpareAi1.HIHI = 1;
+double $(top)PNB022:SpareAi1.HIGH = 0.990;
+double $(top)PNB022:SpareAi1.LOW  = -0.1;
+double $(top)PNB022:SpareAi1.LOLO = -0.1;
+double $(top)PNB022:SpareAi1.AOFF = -3;		
+string $(top)PNB022:SpareAi1.HHSV = "MAJOR";	
+string $(top)PNB022:SpareAi1.HSV  = "MINOR";	
+string $(top)PNB022:SpareAi1.LSV  = "MINOR";	
+string $(top)PNB022:SpareAi1.LLSV = "MAJOR";	
+
+string $(top)PNB028:SpareAi1.EGU  = "psig";	 
+string $(top)PNB028:SpareAi1.LINR = "LINEAR";	
+double $(top)PNB028:SpareAi1.EGUF = 1.04;	
+double $(top)PNB028:SpareAi1.EGUL = -1.44;
+double $(top)PNB028:SpareAi1.HOPR = 1.1;
+double $(top)PNB028:SpareAi1.LOPR = 0;
+double $(top)PNB028:SpareAi1.PREC = 3;
+double $(top)PNB028:SpareAi1.HIHI = 1;
+double $(top)PNB028:SpareAi1.HIGH = 0.990;
+double $(top)PNB028:SpareAi1.LOW  = -0.1;
+double $(top)PNB028:SpareAi1.LOLO = -0.1;
+double $(top)PNB028:SpareAi1.AOFF = 15;		
+string $(top)PNB028:SpareAi1.HHSV = "MAJOR";	
+string $(top)PNB028:SpareAi1.HSV  = "MINOR";	
+string $(top)PNB028:SpareAi1.LSV  = "MINOR";	
+string $(top)PNB028:SpareAi1.LLSV = "MAJOR";	
+
+string $(top)PNB033:SpareAi1.EGU  = "psig";	 
+string $(top)PNB033:SpareAi1.LINR = "LINEAR";	
+double $(top)PNB033:SpareAi1.EGUF = 1.04;	
+double $(top)PNB033:SpareAi1.EGUL = -1.44;
+double $(top)PNB033:SpareAi1.HOPR = 1.1;
+double $(top)PNB033:SpareAi1.LOPR = 0;
+double $(top)PNB033:SpareAi1.PREC = 3;
+double $(top)PNB033:SpareAi1.HIHI = 1;
+double $(top)PNB033:SpareAi1.HIGH = 0.990;
+double $(top)PNB033:SpareAi1.LOW  = -0.1;
+double $(top)PNB033:SpareAi1.LOLO = -0.1;
+double $(top)PNB033:SpareAi1.AOFF = 47;	
+string $(top)PNB033:SpareAi1.HHSV = "MAJOR";	
+string $(top)PNB033:SpareAi1.HSV  = "MINOR";	
+string $(top)PNB033:SpareAi1.LSV  = "MINOR";	
+string $(top)PNB033:SpareAi1.LLSV = "MAJOR";	
+
+# Pressure Sensor alarms
+float $(top)apss:sensor004.HIGH = 0.38;		# Warning level N/cm^2
+float $(top)apss:sensor004.HIHI = 0.42;		# Lift off pressure @ zenith
+float $(top)apss:sensor004.HOPR = 0.5;		# Operator limit
+
+float $(top)apss:sensor009.HIGH = 0.38; 	# Warning level N/cm^2
+float $(top)apss:sensor009.HIHI = 0.42; 	# Lift off pressure @ zenith
+float $(top)apss:sensor009.HOPR = 0.5;  	# Operator limit
+
+float $(top)apss:sensor015.HIGH = 0.38; 	# Warning level N/cm^2
+float $(top)apss:sensor015.HIHI = 0.42; 	# Lift off pressure @ zenith
+float $(top)apss:sensor015.HOPR = 0.5;  	# Operator limit
+
+float $(top)apss:sensor022.HIGH = 0.38; 	# Warning level N/cm^2
+float $(top)apss:sensor022.HIHI = 0.42; 	# Lift off pressure @ zenith
+float $(top)apss:sensor022.HOPR = 0.5;  	# Operator limit
+
+float $(top)apss:sensor028.HIGH = 0.38; 	# Warning level N/cm^2
+float $(top)apss:sensor028.HIHI = 0.42; 	# Lift off pressure @ zenith
+float $(top)apss:sensor028.HOPR = 0.5;  	# Operator limit
+
+float $(top)apss:sensor033.HIGH = 0.38; 	# Warning level N/cm^2
+float $(top)apss:sensor033.HIHI = 0.42; 	# Lift off pressure @ zenith
+float $(top)apss:sensor033.HOPR = 0.5;  	# Operator limit
+
+###############################################################
+# Air Seals
+###############################################################
+
+# Inner Seal
+float $(top)apssSeals:Fi.B	= 14;		# di: Distance to M1 edge (cm)
+float $(top)apssSeals:Pi.A	= 0.676774; 	# mi: Pressure:force ratio (cm)
+float $(top)apssSeals:Pi.B	= 0.493467;	# si: Offset pressure (N/cm^2)
+float $(top)apssSeals:selInner.A = 0.0; 	# Deflate pressure (N/cm^2)
+float $(top)apssSeals:selInner.D = 2.0; 	# Initial Manual demand (N/cm^2)
+float $(top)apssSeals:force.D	= 440;		# Inner Seal length (cm)
+float $(top)apssSeals:innerMoving.D = 0.05;	# Deviation allowed (N/cm^2)
+float $(top)apssSeals:innerMoving.E = 5;	# Settling time (ticks)
+
+float $(top)PNB041:PnuDemand.EGUF = 6.2;	# Conversion high (N/cm^2)
+float $(top)PNB041:PnuDemand.DRVH = 5.0;	# Max output (N/cm^2)
+float $(top)PNB041:PnuDemand.HIGH = 4.8;	# Warning level
+float $(top)PNB041:PnuDemand.HIHI = 5.0;	# Alarm level
+float $(top)PNB041:PnuDemand.HOPR = 5.0;	# Operator limit
+float $(top)PNB041:JocPressure.EGUF = 9.11;	# Pressure feedback Conversion
+float $(top)PNB041:JocPressure.EGUL = -9.11;	# Pressure feedback Conversion
+float $(top)PNB041:JocPressure.HOPR = 9.5;	# High display limit (psi)
+float $(top)PNB041:JocPressure.LOPR = 0.0;	# Low display limit
+
+# Outer Seal
+float $(top)apssSeals:Fo.B	= 5.7;		# do: Distance to M1 edge (cm)
+float $(top)apssSeals:Fo.C	= 0.746;	# Fl: Force from laterals
+float $(top)apssSeals:Po.A	= 0.4766;	# mo: Pressure:force ratio (cm)
+float $(top)apssSeals:Po.B	= 0.3;	# so: Offset pressure (N/cm^2)
+float $(top)apssSeals:selOuter.A = 0.0; 	# Deflate pressure (N/cm^2)
+float $(top)apssSeals:selOuter.D = 2.7; 	# Initial Manual demand (N/cm^2)
+float $(top)apssSeals:force.H	= 2450;		# Outer Seal length (cm)
+float $(top)apssSeals:outerMoving.D = 0.05;	# Deviation allowed (N/cm^2)
+float $(top)apssSeals:outerMoving.E = 5;	# Settling time (ticks)
+
+float $(top)PNB014:PnuDemand.EGUF = 6.2;	# Conversion high (N/cm^2)
+float $(top)PNB014:PnuDemand.DRVH = 5.0;	# Max output (N/cm^2)
+float $(top)PNB014:PnuDemand.HIGH = 4.8;	# Warning level
+float $(top)PNB014:PnuDemand.HIHI = 5.0;	# Alarm level
+float $(top)PNB014:PnuDemand.HOPR = 5.0;	# Operator limit
+float $(top)PNB014:JocPressure.EGUF = 9.11;	# Pressure feedback Conversion
+float $(top)PNB014:JocPressure.EGUL = -9.11;	# Pressure feedback Conversion
+float $(top)PNB014:JocPressure.HOPR = 9.5;	# High display limit
+float $(top)PNB014:JocPressure.LOPR = -0.2;	# Low display limit
+
+
+###############################################################
+# Air-bag & Seal Simulators
+###############################################################
+float $(top)apss:simFeedback	= 0.5;		# Feedback ratio
+float $(top)apss:simFactor	= 1.0;		# Demand -> Pressure Sensor
+
+float $(top)apssSeals:innerPressure.C = 0.6; 	# Feedback ratio
+float $(top)apssSeals:outerPressure.C = 0.7; 	# Feedback ratio

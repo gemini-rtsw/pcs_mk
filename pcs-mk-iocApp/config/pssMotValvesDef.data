@@ -1,0 +1,12 @@
+# enable the output
+long $(top)ANB031:binOut1.PROC  = 1;		# process the record
+long $(top)ANB035:binOut1.PROC  = 1;		# process the record
+long $(top)ANB038:binOut1.PROC  = 1;		# process the record
+long $(top)ANB042:binOut1.PROC  = 1;		# process the record
+long $(top)ANB047:binOut1.PROC  = 1;		# process the record
+long $(top)ANB050:binOut1.PROC  = 1;		# process the record
+
+#######################################################################
+# start (valve) mode directive
+long $(top)mode.DIR = 3;
+

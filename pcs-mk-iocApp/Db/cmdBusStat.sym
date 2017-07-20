@@ -1,0 +1,20 @@
+[symbol2]
+bbox -192 -160 192 64
+port 96 -96 100 1792 VAL symbol 2 192 -96 0
+port -96 -96 100 1792 SLNK symbol 1 -192 -96 0
+uniq 20
+[tools]
+[attributes]
+p -112 -146 100 0 1 seta:bus canx
+[layers]
+<symbol>
+l 150 0 0 -80 -16 Bus Status
+l 100 0 0 0 32 cmdBusStat
+r 0 128 64 -128 -160
+v 0 128 -96
+192 -96
+_
+v 0 -192 -96
+-128 -96
+_
+[comments]

@@ -1,0 +1,20 @@
+[symbol2]
+bbox 160 992 560 1152
+port 464 1088 100 1792 VAL symbol 2 560 1088 0
+port 256 1088 100 1792 INP symbol 1 160 1088 0
+uniq 10
+[tools]
+[attributes]
+p 240 1040 100 0 1 seta:sensor S1
+p 240 1008 100 0 1 setb:simInp VALA
+[layers]
+<symbol>
+l 100 0 0 272 1120 pssConvPosnSensor
+r 0 224 992 496 1152
+v 0 496 1088
+560 1088
+_
+v 0 160 1088
+224 1088
+_
+[comments]

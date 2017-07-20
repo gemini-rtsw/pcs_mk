@@ -1,0 +1,14 @@
+[symbol2]
+bbox 32 32 288 256
+uniq 39
+[tools]
+[attributes]
+p 160 48 100 0 -1 seta:group 
+[layers]
+<symbol>
+l 100 0 0 80 96 iosAxGenGroup1
+l 120 0 0 112 176 General
+l 120 1 0 160 208 Axial
+l 120 1 0 160 144 I/O Group
+r 0 32 32 288 256
+[comments]

@@ -1,0 +1,35 @@
+[symbol2]
+bbox -384 608 192 944
+port -256 656 100 1792 Ch2_SLNK symbol 1 -384 656 0
+port -256 704 100 1792 Ch1_SLNK symbol 1 -384 704 0
+port 80 752 100 1792 Ch2Val symbol 2 192 752 0
+port 80 816 100 1792 Ch1Val symbol 2 192 816 0
+port -272 752 100 1792 Ch2In symbol 1 -384 752 0
+port -272 816 100 1792 Ch1In symbol 1 -384 816 0
+uniq 1
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 16 912 pssMcbSol
+l 200 0 0 -288 864 Solenoid Control
+r 0 -320 928 128 608
+v 0 -384 656
+-320 656
+_
+v 0 -384 704
+-320 704
+_
+v 0 128 752
+192 752
+_
+v 0 128 816
+192 816
+_
+v 0 -384 752
+-320 752
+_
+v 0 -384 816
+-320 816
+_
+[comments]

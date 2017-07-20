@@ -1,0 +1,34 @@
+[symbol2]
+bbox 352 544 832 880
+port 704 640 100 1792 FineVol symbol 2 832 640 0
+port 704 704 100 1792 CoarseVol symbol 2 832 704 0
+port 464 640 100 1792 SLNK symbol 1 352 640 0
+port 464 672 100 1792 OIF symbol 1 352 672 0
+port 464 704 100 1792 Demand symbol 1 352 704 0
+uniq 5
+[tools]
+[attributes]
+p 448 590 100 0 1 set:box nnn
+p 448 558 100 0 1 seta:sector n
+[layers]
+<symbol>
+l 200 0 0 512 752 Control
+l 200 0 0 464 800 Axial Sector
+l 100 0 0 624 848 pssAxialMC
+r 0 416 880 768 544
+v 0 768 640
+832 640
+_
+v 0 768 704
+832 704
+_
+v 0 352 640
+416 640
+_
+v 0 352 672
+416 672
+_
+v 0 352 704
+416 704
+_
+[comments]

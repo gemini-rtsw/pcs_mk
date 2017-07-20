@@ -1,0 +1,14 @@
+[symbol2]
+bbox -96 64 224 224
+uniq 10
+[tools]
+[attributes]
+p -48 144 100 0 1 seta:panel n
+p -48 112 100 0 1 setb:heat_box nnn
+p -48 80 100 0 1 setc:sens_box nnn
+[layers]
+<symbol>
+l 100 0 0 80 192 tmsRadPanel
+l 150 0 0 -80 160 Radiation Panel
+r 0 -96 224 224 64
+[comments]

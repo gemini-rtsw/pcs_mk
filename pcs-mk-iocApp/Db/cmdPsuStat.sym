@@ -1,0 +1,19 @@
+[symbol2]
+bbox -192 -160 192 64
+port -96 -96 100 1792 SLINK symbol 1 -192 -96 0
+port 96 -96 100 1792 VAL symbol 2 192 -96 0
+uniq 21
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 0 32 cmdPsuStat
+l 100 0 0 -96 -32 Cell PSU Status
+r 0 128 64 -128 -160
+v 0 -192 -96
+-128 -96
+_
+v 0 128 -96
+192 -96
+_
+[comments]

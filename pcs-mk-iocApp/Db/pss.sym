@@ -1,0 +1,13 @@
+[symbol2]
+bbox -144 -272 144 272
+uniq 10
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 250 1 0 0 64 Subsys
+l 250 1 0 0 128 Support
+l 250 1 0 0 192 Passive
+l 100 0 0 -18 -5 pss
+r 0 -144 -272 144 272
+[comments]

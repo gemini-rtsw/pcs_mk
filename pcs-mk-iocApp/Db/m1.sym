@@ -1,0 +1,14 @@
+[symbol2]
+bbox -192 -160 192 160
+uniq 1
+[tools]
+[attributes]
+[layers]
+<symbol>
+a 0 0 0 16 -16 360
+a 0 0 0 96 -96 360
+l 100 0 0 -12 -5 m1
+r 0 -160 -32 -128 32
+r 0 128 -32 160 32
+r 0 -192 -160 192 160
+[comments]

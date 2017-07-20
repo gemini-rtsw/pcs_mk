@@ -21,8 +21,23 @@
 
 TEMPLATE_TOP=$(EPICS_BASE)/templates/makeBaseApp/top
 
-# If using the sequencer, point SNCSEQ at its top directory:
-#SNCSEQ=$(EPICS_BASE)/../modules/soft/seq
+WORKSUP = /gem_sw/work/R3.14.12.4/support
+PRODSUP = /gem_sw/prod/R3.14.12.4/support
+
+ASYN=$(PRODSUP)/asyn/4-29-1-1
+IOCSTATS=$(PRODSUP)/iocStats/3-1-14-2
+SNCSEQ=$(PRODSUP)/seq/2-2-3-1
+GEMREC=$(PRODSUP)/geminiRec/4-1-5
+BANCOM=$(PRODSUP)/bancomm/1-6-4
+PVLOAD=$(PRODSUP)/pvload/1-1-1
+IPAC=$(PRODSUP)/ipac/2-14-2
+XYCOM=$(PRODSUP)/xycom/2-1-3
+STD=$(PRODSUP)/std/3-4-1
+TIMELIB=$(PRODSUP)/timelib/1-9-5
+SLALIB=$(PRODSUP)/slalib/1-9-5
+DEVSYMB=$(PRODSUP)/symb/1-0
+GEMUTILS=$(PRODSUP)/gemUtil/1-3
+
 
 # EPICS_BASE usually appears last so other apps can override stuff:
 EPICS_BASE=/gem_sw/epics/R3.14.12.4/base

@@ -1,0 +1,243 @@
+#######################################################################
+#
+# Default startup parameters Cell Sensing System
+#
+#	Accelerometers
+#	Temperature sensors
+#
+#######################################################################
+#
+#	Accelerometers
+#
+#	Accelerometer X
+#
+double $(top)ANB101:SpareAi2.EGUF	= 5;	# Max Acceleration
+double $(top)ANB101:SpareAi2.EGUL	= -5;	# Min Acceleration
+string $(top)ANB101:SpareAi2.EGU	= "G";	# Units
+double $(top)ANB101:SpareAi2.HOPR	= 5;	# Max Acceleration
+double $(top)ANB101:SpareAi2.LOPR	= -5;	# Min Acceleration
+double $(top)ANB101:SpareAi2.HIGH	= 2;
+string $(top)ANB101:SpareAi2.HSV	= "MINOR";
+double $(top)ANB101:SpareAi2.LOW	= -2;
+string $(top)ANB101:SpareAi2.LSV	= "MINOR";
+double $(top)ANB101:SpareAi2.HIHI	= 3;
+string $(top)ANB101:SpareAi2.HHSV	= "MAJOR";
+double $(top)ANB101:SpareAi2.LOLO	= -3;
+string $(top)ANB101:SpareAi2.LLSV	= "MAJOR";
+#	
+#	Accelerometer Y
+#
+double $(top)ANB102:SpareAi2.EGUF	= 5;	# Max Acceleration
+double $(top)ANB102:SpareAi2.EGUL	= -5;	# Min Acceleration
+string $(top)ANB102:SpareAi2.EGU	= "G";	# Units
+double $(top)ANB102:SpareAi2.HOPR	= 5;	# Max Acceleration
+double $(top)ANB102:SpareAi2.LOPR	= -5;	# Min Acceleration
+double $(top)ANB102:SpareAi2.HIGH	= 2;
+string $(top)ANB102:SpareAi2.HSV	= "MINOR";
+double $(top)ANB102:SpareAi2.LOW	= -2;
+string $(top)ANB102:SpareAi2.LSV	= "MINOR";
+double $(top)ANB102:SpareAi2.HIHI	= 3;
+string $(top)ANB102:SpareAi2.HHSV	= "MAJOR";
+double $(top)ANB102:SpareAi2.LOLO	= -3;
+string $(top)ANB102:SpareAi2.LLSV	= "MAJOR";
+#	
+#	
+#	Accelerometer Z
+#
+double $(top)ANB103:SpareAi2.EGUF	= 5;	# Max Acceleration
+double $(top)ANB103:SpareAi2.EGUL	= -5;	# Min Acceleration
+string $(top)ANB103:SpareAi2.EGU	= "G";	# Units
+double $(top)ANB103:SpareAi2.HOPR	= 5;	# Max Acceleration
+double $(top)ANB103:SpareAi2.LOPR	= -5;	# Min Acceleration
+double $(top)ANB103:SpareAi2.HIGH	= 2;
+string $(top)ANB103:SpareAi2.HSV	= "MINOR";
+double $(top)ANB103:SpareAi2.LOW	= -2;
+string $(top)ANB103:SpareAi2.LSV	= "MINOR";
+double $(top)ANB103:SpareAi2.HIHI	= 3;
+string $(top)ANB103:SpareAi2.HHSV	= "MAJOR";
+double $(top)ANB103:SpareAi2.LOLO	= -3;
+string $(top)ANB103:SpareAi2.LLSV	= "MAJOR";
+#	
+#
+########################################################################
+#
+#	Temperature Sensors
+#
+########################################################################
+#
+double $(top)ANB002:ExtTemp1.EGUL	= -90.678;	# Floor/roof	
+double $(top)ANB002:ExtTemp1.EGUF	=  62.279;
+#	
+double $(top)ANB004:ExtTemp1.EGUL	= -87.916;	# Floor/roof
+double $(top)ANB004:ExtTemp1.EGUF	=  67.318;
+#	
+double $(top)ANB006:ExtTemp1.EGUL	= -92.771;	# Floor/roof	
+double $(top)ANB006:ExtTemp1.EGUF	=  57.944;	
+#	
+double $(top)ANB008:ExtTemp1.EGUL	= -90.753;	# Floor/roof	
+double $(top)ANB008:ExtTemp1.EGUF	=  62.204;	
+#	
+double $(top)ANB010:ExtTemp1.EGUL	= -91.797;	# Floor/roof	
+double $(top)ANB010:ExtTemp1.EGUF	=  60.569;	
+#	
+double $(top)ANB012:ExtTemp1.EGUL	= -92.448;	# Floor/roof	
+double $(top)ANB012:ExtTemp1.EGUF	=  59.201;	
+#	
+double $(top)ANB032:ExtTemp1.EGUL	= -89.597;	# Floor/roof	
+double $(top)ANB032:ExtTemp1.EGUF	=  64.390;	
+#	
+double $(top)ANB033:ExtTemp1.EGUL	= -89.484;	# Bipod
+double $(top)ANB033:ExtTemp1.EGUF	=  64.503;	
+#	
+double $(top)ANB034:ExtTemp1.EGUL	= -89.937;	# Air	
+double $(top)ANB034:ExtTemp1.EGUF	=  63.716;	
+#	
+double $(top)ANB035:ExtTemp1.EGUL	= -90.565;	# Bipod	
+double $(top)ANB035:ExtTemp1.EGUF	=  62.327;	
+#	
+double $(top)ANB037:ExtTemp1.EGUL	= -88.161;	# Floor/roof	
+double $(top)ANB037:ExtTemp1.EGUF	=  66.971;	
+#	
+double $(top)ANB038:ExtTemp1.EGUL	= -90.331;	# Bipod	
+double $(top)ANB038:ExtTemp1.EGUF	=  62.294;	
+#	
+double $(top)ANB039:ExtTemp1.EGUL	= -86.561;	# Air	
+double $(top)ANB039:ExtTemp1.EGUF	=  65.153;	
+#	
+double $(top)ANB040:ExtTemp1.EGUL	= -93.144;	# Bipod	
+double $(top)ANB040:ExtTemp1.EGUF	=  57.699;	
+#	
+double $(top)ANB041:ExtTemp1.EGUL	= -91.581;	# Floor/roof	
+double $(top)ANB041:ExtTemp1.EGUF	=  60.719;	
+#	
+double $(top)ANB044:ExtTemp1.EGUL	= -91.623;	# Floor/roof	
+double $(top)ANB044:ExtTemp1.EGUF	=  60.547;	
+#	
+double $(top)ANB045:ExtTemp1.EGUL	= -91.613;	# Bipod	
+double $(top)ANB045:ExtTemp1.EGUF	=  60.818;	
+#	
+double $(top)ANB046:ExtTemp1.EGUL	= -89.653;	# Air	
+double $(top)ANB046:ExtTemp1.EGUF	=  64.333;	
+#	
+double $(top)ANB047:ExtTemp1.EGUL	= -90.886;	# Bipod	
+double $(top)ANB047:ExtTemp1.EGUF	=  61.480;	
+#	
+double $(top)ANB048:ExtTemp1.EGUL	= -93.379;	# Floor/roof	
+double $(top)ANB048:ExtTemp1.EGUF	=  57.144;	
+#	
+double $(top)ANB050:ExtTemp1.EGUL	= -93.059;	# Bipod	
+double $(top)ANB050:ExtTemp1.EGUF	=  57.720;	
+#	
+double $(top)ANB051:ExtTemp1.EGUL	= -88.853;	# Air
+double $(top)ANB051:ExtTemp1.EGUF	=  65.704;	
+#	
+double $(top)ANB052:ExtTemp1.EGUL	= -93.514;	# Bipod	
+double $(top)ANB052:ExtTemp1.EGUF	=  56.372;	
+#	
+double $(top)ANB053:ExtTemp1.EGUL	= -91.551;	# Floor/roof	
+double $(top)ANB053:ExtTemp1.EGUF	=  60.978;	
+#	
+double $(top)ANB088:ExtTemp1.EGUL	= -92.133;	# Floor/roof	
+double $(top)ANB088:ExtTemp1.EGUF	=  59.744;	
+#	
+double $(top)ANB094:ExtTemp1.EGUL	= -91.187;	# Floor/roof	
+double $(top)ANB094:ExtTemp1.EGUF	=  61.310;	
+#	
+double $(top)ANB099:ExtTemp1.EGUL	= -91.725;	# Floor/roof	
+double $(top)ANB099:ExtTemp1.EGUF	=  60.444;	
+#	
+double $(top)ANB106:ExtTemp1.EGUL	= -92.436;	# Floor/roof	
+double $(top)ANB106:ExtTemp1.EGUF	=  58.890;	
+#	
+double $(top)ANB111:ExtTemp1.EGUL	= -93.248;	# Floor/roof	
+double $(top)ANB111:ExtTemp1.EGUF	=  57.242;	
+#	
+double $(top)ANB117:ExtTemp1.EGUL	= -92.457;	# Floor/roof	
+double $(top)ANB117:ExtTemp1.EGUF	=  58.707;	
+#
+# as of april 24th 20002 - mbec
+#	
+double $(top)ANB097:ExtTemp1.EGUL	= -88.1;	# Aperture plate	
+double $(top)ANB097:ExtTemp1.EGUF	= 57.7;	
+double $(top)ANB097:ExtTemp1.AOFF	= -190.0;	
+#	
+double $(top)ANB098:ExtTemp1.EGUL	= -86.3;	# M1 optical surface	
+double $(top)ANB098:ExtTemp1.EGUF	= 59.6;	
+double $(top)ANB098:ExtTemp1.AOFF	= -190.0;	
+#
+double $(top)ANB101:ExtTemp1.EGUL   = -83.8;
+double $(top)ANB101:ExtTemp1.EGUF   = 65.0;
+double $(top)ANB101:ExtTemp1.AOFF   = -190;
+#
+double $(top)ANB103:ExtTemp1.EGUL   = -86.0;
+double $(top)ANB103:ExtTemp1.EGUF   = 60.9;
+double $(top)ANB103:ExtTemp1.AOFF   = -190;
+#
+# Not fitted as of 8 Jan 98
+#	
+double $(top)ANB001:ExtTemp1.EGUL	= -85.281;	# Aperture plate	
+double $(top)ANB001:ExtTemp1.EGUF	=  72.403;	
+#	
+double $(top)ANB007:ExtTemp1.EGUL	= -91.144;	# Aperture plate	
+double $(top)ANB007:ExtTemp1.EGUF	=  61.452;	
+#	
+double $(top)ANB089:ExtTemp1.EGUL	= -90.375;	# Aperture plate	
+double $(top)ANB089:ExtTemp1.EGUF	=  63.145;	
+#	
+double $(top)ANB107:ExtTemp1.EGUL	= -99.640;	# Aperture plate	
+double $(top)ANB107:ExtTemp1.EGUF	=  64.200;	
+#	
+double $(top)ANB115:ExtTemp1.EGUL	= -90.762;	# Aperture plate	
+double $(top)ANB115:ExtTemp1.EGUF	=  62.264;	
+#	
+double $(top)ANB003:ExtTemp1.EGUL	= -90.246;	# M1 optical surface	
+double $(top)ANB003:ExtTemp1.EGUF	=  62.976;	
+#	
+double $(top)ANB005:ExtTemp1.EGUL	= -90.647;	# M1 optical surface	
+double $(top)ANB005:ExtTemp1.EGUF	=  62.179;	
+#	
+double $(top)ANB009:ExtTemp1.EGUL	= -91.915;	# M1 optical surface	
+double $(top)ANB009:ExtTemp1.EGUF	=  60.092;	
+#	
+double $(top)ANB011:ExtTemp1.EGUL	= -89.966;	# M1 optical surface	
+double $(top)ANB011:ExtTemp1.EGUF	=  63.720;	
+#	
+double $(top)ANB090:ExtTemp1.EGUL	= -87.804;	# M1 optical surface	
+double $(top)ANB090:ExtTemp1.EGUF	=  67.600;	
+#	
+double $(top)ANB091:ExtTemp1.EGUL	= -92.626;	# M1 optical surface	
+double $(top)ANB091:ExtTemp1.EGUF	=  58.829;	
+#	
+double $(top)ANB100:ExtTemp1.EGUL	= -90.838;	# M1 optical surface	
+double $(top)ANB100:ExtTemp1.EGUF	=  61.823;	
+#	
+double $(top)ANB108:ExtTemp1.EGUL	= -93.070;	# M1 optical surface	
+double $(top)ANB108:ExtTemp1.EGUF	=  57.966;	
+#	
+double $(top)ANB109:ExtTemp1.EGUL	= -87.787;	# M1 optical surface	
+double $(top)ANB109:ExtTemp1.EGUF	=  67.924;	
+#	
+double $(top)ANB116:ExtTemp1.EGUL	= -90.953;	# M1 optical surface	
+double $(top)ANB116:ExtTemp1.EGUF	=  60.858;	
+#	
+double $(top)ANB118:ExtTemp1.EGUL	= -89.113;	# M1 optical surface	
+double $(top)ANB118:ExtTemp1.EGUF	=  65.142;	
+#	
+double $(top)PNB002:ExtTemp1.EGUL	= -80.520;	# M1 air	
+double $(top)PNB002:ExtTemp1.EGUF	=  80.520;	
+#	
+double $(top)PNB007:ExtTemp1.EGUL	= -80.520;	# M1 air	
+double $(top)PNB007:ExtTemp1.EGUF	=  80.520;	
+#	
+double $(top)PNB012:ExtTemp1.EGUL	= -80.520;	# M1 air	
+double $(top)PNB012:ExtTemp1.EGUF	=  80.520;	
+#	
+double $(top)PNB018:ExtTemp1.EGUL	= -80.520;	# M1 air	
+double $(top)PNB018:ExtTemp1.EGUF	=  80.520;	
+#	
+double $(top)PNB018:ExtTemp1.EGUL	= -80.520;	# M1 air	
+double $(top)PNB018:ExtTemp1.EGUF	=  80.520;	
+#	
+double $(top)PNB018:ExtTemp1.EGUL	= -80.520;	# M1 air	
+double $(top)PNB018:ExtTemp1.EGUF	=  80.520;	
+

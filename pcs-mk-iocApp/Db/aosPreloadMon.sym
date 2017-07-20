@@ -1,0 +1,12 @@
+[symbol2]
+bbox -32 128 160 272
+uniq 10
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 0 160 Monitoring
+l 100 0 0 16 192 Preload
+l 100 0 0 -16 240 aosPreloadMon 
+r 0 -32 128 160 272
+[comments]

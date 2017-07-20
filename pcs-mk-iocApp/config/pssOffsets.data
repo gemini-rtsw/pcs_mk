@@ -1,0 +1,9 @@
+# Offset in mm
+double $(top)pss:posnS1.G    =  0.030;	# Lat Posn X1
+double $(top)pss:posnS2.G    =  0.597;	# Lat Posn X2
+double $(top)pss:posnS3.G    =  0.031;	# Lat Posn Y1
+double $(top)pss:posnS4.G    =  0.058;	# Lat Posn Y2
+double $(top)pss:posnS5.G    = -3.354;	# AX2 (+X +Y)
+double $(top)pss:posnS6.G    = -3.819;	# AX2 (-X +Y)
+double $(top)pss:posnS7.G    = -3.382;	# AX2 (-X -Y)
+double $(top)pss:posnS8.G    = -3.586;	# AX2 (+X -Y)

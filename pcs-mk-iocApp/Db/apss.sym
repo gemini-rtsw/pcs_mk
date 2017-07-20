@@ -1,0 +1,14 @@
+[symbol2]
+bbox -144 -272 144 272
+uniq 10
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 250 1 0 0 0 Subsys
+l 250 1 0 0 64 Support
+l 250 1 0 0 128 Pressure
+l 250 1 0 0 192 Air
+l 100 1 0 0 -64 apss
+r 0 -144 -272 144 272
+[comments]

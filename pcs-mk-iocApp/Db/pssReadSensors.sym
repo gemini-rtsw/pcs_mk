@@ -1,0 +1,35 @@
+[symbol2]
+bbox 32 384 544 992
+port 416 480 100 1792 P6 symbol 2 544 480 0
+port 416 544 100 1792 P5 symbol 2 544 544 0
+port 416 608 100 1792 P4 symbol 2 544 608 0
+port 416 672 100 1792 P3 symbol 2 544 672 0
+port 416 736 100 1792 P2 symbol 2 544 736 0
+port 416 800 100 1792 P1 symbol 2 544 800 0
+uniq 11
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 272 960 pssReadSensors
+l 100 0 0 128 928 READ POSITION SENSORS
+r 0 480 992 32 384
+v 0 480 480
+544 480
+_
+v 0 480 544
+544 544
+_
+v 0 480 608
+544 608
+_
+v 0 480 672
+544 672
+_
+v 0 480 736
+544 736
+_
+v 0 480 800
+544 800
+_
+[comments]

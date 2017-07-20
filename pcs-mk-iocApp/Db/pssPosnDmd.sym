@@ -1,0 +1,45 @@
+[symbol2]
+bbox 288 688 736 960
+port 624 736 100 1792 FLNK symbol 2 736 736 0
+port 624 896 100 1792 posnDmd symbol 2 736 896 0
+port 384 736 100 1792 Rz symbol 1 288 736 0
+port 384 768 100 1792 Ry symbol 1 288 768 0
+port 384 800 100 1792 Rx symbol 1 288 800 0
+port 384 832 100 1792 Tz symbol 1 288 832 0
+port 384 864 100 1792 Ty symbol 1 288 864 0
+port 384 896 100 1792 Tx symbol 1 288 896 0
+uniq 21
+[tools]
+[attributes]
+p 400 704 100 0 1 seta:positionSet A
+[layers]
+<symbol>
+l 150 0 0 448 832 Position
+l 100 0 0 544 928 pssPosnDmd
+l 150 0 0 464 784 Demand
+r 0 352 688 672 960
+v 0 672 736
+736 736
+_
+v 0 672 896
+736 896
+_
+v 0 288 736
+352 736
+_
+v 0 288 768
+352 768
+_
+v 0 288 800
+352 800
+_
+v 0 288 832
+352 832
+_
+v 0 288 864
+352 864
+_
+v 0 288 896
+352 896
+_
+[comments]

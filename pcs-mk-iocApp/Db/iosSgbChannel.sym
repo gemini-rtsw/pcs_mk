@@ -1,0 +1,21 @@
+[symbol2]
+bbox -32 0 400 256
+port 304 64 100 1792 FLNK symbol 2 400 64 0
+port 64 64 100 1792 SLNK symbol 1 -32 64 0
+uniq 65
+[tools]
+[attributes]
+p 48 14 100 0 1 seta:chan n
+[layers]
+<symbol>
+l 150 0 0 64 128 Strain Gauge
+l 150 0 0 64 80 Channel
+l 100 0 0 176 224 iosSgbChannel
+r 0 32 256 336 0
+v 0 336 64
+400 64
+_
+v 0 -32 64
+32 64
+_
+[comments]

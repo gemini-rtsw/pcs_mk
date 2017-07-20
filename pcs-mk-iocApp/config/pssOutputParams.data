@@ -1,0 +1,129 @@
+#
+# PCS pvLoad parameter definition file
+# This version for the dummy mirror
+#
+# Default startup parameters for stepper motors
+#
+#	X-Definer
+#
+double $(top)MCB001:M1:EncRatio	= 4096;		# Encoder steps/mot rev
+double $(top)MCB001:M1:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB001:M1:Limit	= 4500;		# Max enc steps (1000s) 4500000
+double $(top)MCB001:M1:MaxVel	= 5000;		# Max motor speed
+#	
+#	Lateral sector 1
+#
+double $(top)MCB036:M1:EncRatio	= 205;		# Encoder steps / motor rev
+double $(top)MCB036:M1:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB036:M1:Limit	= 245;		# Max enc steps (1000s) 245798
+double $(top)MCB036:M1:MaxVel	= 2000;		# Max motor speed
+#	
+#	Lateral sector 2
+#
+double $(top)MCB035:M2:EncRatio	= 205;		# Encoder steps / motor rev
+double $(top)MCB035:M2:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB035:M2:Limit	= 245;		# Max enc steps (1000s) 245798
+double $(top)MCB035:M2:MaxVel	= 2000;		# Max motor speed
+#	
+#	Axial sector 1
+#   Coarse
+double $(top)MCB005:M1:EncRatio	= 4096;		# Encoder steps / motor rev
+double $(top)MCB005:M1:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB005:M1:Limit	= 7300;		# Max enc steps (1000s)7373000
+double $(top)MCB005:M1:MaxVel	= 1000;		# Max motor speed
+#	
+#   Fine
+double $(top)MCB005:M2:EncRatio	= 4096;		# Encoder steps / motor rev
+double $(top)MCB005:M2:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB005:M2:Limit	= 9000;		# Max enc steps (1000s) 9011000
+double $(top)MCB005:M2:MaxVel	= 5000;		# Max motor speed
+#	
+#	Axial sector 2
+#   Coarse
+double $(top)MCB006:M1:EncRatio	= 4096;		# Encoder steps / motor rev
+double $(top)MCB006:M1:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB006:M1:Limit	= 7300;		# Max enc steps (1000s)7373000
+double $(top)MCB006:M1:MaxVel	= 1000;		# Max motor speed 
+#
+#   Fine	
+double $(top)MCB006:M2:EncRatio	= 4096;		# Encoder steps / motor rev
+double $(top)MCB006:M2:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB006:M2:Limit	= 9000;		# Max enc steps (1000s) 9011000
+double $(top)MCB006:M2:MaxVel	= 5000;		# Max motor speed 
+#	
+#	Axial sector 3
+#   Coarse
+double $(top)MCB010:M1:EncRatio	= 4096;		# Encoder steps / motor rev
+double $(top)MCB010:M1:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB010:M1:Limit	= 7300;		# Max enc steps (1000s)7373000
+double $(top)MCB010:M1:MaxVel	= 1000;		# Max motor speed
+#	
+#   Fine
+double $(top)MCB010:M2:EncRatio	= 4096;		# Encoder steps / motor rev
+double $(top)MCB010:M2:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB010:M2:Limit	= 9000;		# Max enc steps (1000s) 9011000
+double $(top)MCB010:M2:MaxVel	= 5000;		# Max motor speed
+#	
+#	Axial sector 4
+#   Coarse
+double $(top)MCB027:M1:EncRatio	= 4096;		# Encoder steps / motor rev
+double $(top)MCB027:M1:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB027:M1:Limit	= 7300;		# Max enc steps (1000s)7373000
+double $(top)MCB027:M1:MaxVel	= 1000;		# Max motor speed
+#	
+#   Fine
+double $(top)MCB027:M2:EncRatio	= 4096;		# Encoder steps / motor rev
+double $(top)MCB027:M2:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB027:M2:Limit	= 9000;		# Max enc steps (1000s) 9011000
+double $(top)MCB027:M2:MaxVel	= 5000;		# Max motor speed
+#	
+#	Axial sector 5
+#   Coarse
+double $(top)MCB031:M1:EncRatio	= 4096;		# Encoder steps / motor rev
+double $(top)MCB031:M1:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB031:M1:Limit	= 7300;		# Max enc steps (1000s)7373000 
+double $(top)MCB031:M1:MaxVel	= 1000;		# Max motor speed
+#	
+#   Fine
+double $(top)MCB031:M2:EncRatio	= 4096;		# Encoder steps / motor rev
+double $(top)MCB031:M2:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB031:M2:Limit	= 9000;		# Max enc steps (1000s) 9011000
+double $(top)MCB031:M2:MaxVel	= 5000;		# Max motor speed
+#	
+#	Axial sector 6
+#   Coarse
+double $(top)MCB032:M1:EncRatio	= 4096;		# Encoder steps / motor rev
+double $(top)MCB032:M1:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB032:M1:Limit	= 7300;		# Max enc steps (1000s)7373000
+double $(top)MCB032:M1:MaxVel	= 1000;		# Max motor speed
+#
+#   Fine
+double $(top)MCB032:M2:EncRatio	= 4096;		# Encoder steps / motor rev
+double $(top)MCB032:M2:Slope	= 4000;		# Motor acceleration rate
+double $(top)MCB032:M2:Limit	= 9000;		# Max enc steps (1000s) 9011000
+double $(top)MCB032:M2:MaxVel	= 5000;		# Max motor speed
+#
+#
+# For test puposes only, initialise MC encoders
+double $(top)MCB001:M1:Encoder	= 000;	# X-Definer
+double $(top)MCB036:M1:Encoder	= 000;	# Lateral sector 1
+double $(top)MCB035:M2:Encoder	= 000;	# Lateral sector 2
+double $(top)MCB005:M1:Encoder	= 000;	# Axial sector 1 Coarse
+double $(top)MCB005:M2:Encoder	= 000;	# Axial sector 1 Fine
+double $(top)MCB006:M1:Encoder	= 000;	# Axial sector 2 Coarse
+double $(top)MCB006:M2:Encoder	= 000;	# Axial sector 2 Fine
+double $(top)MCB010:M1:Encoder	= 000;	# Axial sector 3 Coarse
+double $(top)MCB010:M2:Encoder	= 000;	# Axial sector 3 - Fine
+double $(top)MCB027:M1:Encoder	= 000;	# Axial sector 4 Coarse
+double $(top)MCB027:M2:Encoder	= 000;	# Axial sector 4 Fine
+double $(top)MCB031:M1:Encoder	= 000;	# Axial sector 5 Coarse
+double $(top)MCB031:M2:Encoder	= 000;	# Axial sector 5 Fine
+double $(top)MCB032:M1:Encoder	= 000;	# Axial sector 6 Coarse
+double $(top)MCB032:M2:Encoder	= 000;	# Axial sector 6 Fine
+
+#
+#
+# All initilaisation done; Start scanning
+#
+
+int $(top)pss:motEnable 	= 1;		# enable MC motors now

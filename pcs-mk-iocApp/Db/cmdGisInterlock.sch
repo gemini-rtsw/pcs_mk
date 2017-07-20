@@ -1,0 +1,137 @@
+[schematic2]
+uniq 65
+[tools]
+[detail]
+w 2640 891 100 0 n#64 ebis.ebis#56.VAL 2576 880 2752 880 2752 944 2880 944 ebos.ebos#6.DOL
+w 2704 923 100 0 n#63 ebis.ebis#56.FLNK 2576 912 2880 912 ebos.ebos#6.SLNK
+w 2640 1179 100 0 n#62 ebis.ebis#55.VAL 2576 1168 2752 1168 2752 1232 2880 1232 ebos.ebos#5.DOL
+w 2704 1211 100 0 n#61 ebis.ebis#55.FLNK 2576 1200 2880 1200 ebos.ebos#5.SLNK
+w 2648 1787 100 0 n#60 ebis.ebis#53.VAL 2592 1776 2752 1776 2752 1840 2896 1840 ebos.ebos#3.DOL
+w 2640 1483 100 0 n#59 ebis.ebis#54.VAL 2576 1472 2752 1472 2752 1536 2896 1536 ebos.ebos#4.DOL
+w 2712 1515 100 0 n#58 ebis.ebis#54.FLNK 2576 1504 2896 1504 ebos.ebos#4.SLNK
+w 2720 1811 100 0 n#57 ebis.ebis#53.FLNK 2592 1808 2896 1808 ebos.ebos#3.SLNK
+w 1412 1131 100 0 n#52 ebis.ebis#47.VAL 1280 1024 1408 1024 1408 1248 1440 1248 1440 1408 1536 1408 esels.esels#1.INPD
+w 1412 1355 100 0 n#51 ebis.ebis#46.VAL 1280 1280 1408 1280 1408 1440 1536 1440 esels.esels#1.INPC
+w 1320 1539 100 0 n#50 ebis.ebis#45.VAL 1280 1536 1408 1536 1408 1472 1536 1472 esels.esels#1.INPB
+w 1444 1643 100 0 n#49 ebis.ebis#44.VAL 1280 1792 1440 1792 1440 1504 1536 1504 esels.esels#1.INPA
+w 1288 1571 100 0 n#48 ebis.ebis#45.FLNK 1280 1568 1344 1568 junction
+w 1288 1315 100 0 n#48 ebis.ebis#46.FLNK 1280 1312 1344 1312 junction
+w 1336 1067 100 0 n#48 ebis.ebis#47.FLNK 1280 1056 1440 1056 1440 1120 junction
+w 1340 1467 100 0 n#48 ebis.ebis#44.FLNK 1280 1824 1344 1824 1344 1120 1536 1120 esels.esels#1.SLNK
+w 2244 1123 100 0 n#42 edfans.edfans#2.OUTD 2176 1328 2240 1328 2240 928 2320 928 ebis.ebis#56.INP
+w 2276 1283 100 0 n#41 edfans.edfans#2.OUTC 2176 1360 2272 1360 2272 1216 2320 1216 ebis.ebis#55.INP
+w 2276 1451 100 0 n#40 edfans.edfans#2.OUTB 2176 1392 2272 1392 2272 1520 2320 1520 ebis.ebis#54.INP
+w 2236 1619 100 0 n#36 edfans.edfans#2.OUTA 2176 1424 2240 1424 2240 1824 2336 1824 ebis.ebis#53.INP
+w 862 1075 100 0 Demand4 inhier.Demand4.P 784 1072 1024 1072 ebis.ebis#47.INP
+w 862 1331 100 0 Demand3 inhier.Demand3.P 784 1328 1024 1328 ebis.ebis#46.INP
+w 862 1587 100 0 Demand2 inhier.Demand2.P 784 1584 1024 1584 ebis.ebis#45.INP
+w 862 1843 100 0 Demand1 ebis.ebis#44.INP 1024 1840 784 1840 inhier.Demand1.P
+w 1848 1363 100 0 n#22 esels.esels#1.FLNK 1824 1360 1920 1360 edfans.edfans#2.SLNK
+w 1852 1355 100 0 n#21 esels.esels#1.VAL 1824 1328 1856 1328 1856 1392 1920 1392 edfans.edfans#2.DOL
+w 3224 1483 100 0 c#8 ebos.ebos#4.OUT 3152 1472 3344 1472 outhier.Out2.p
+w 3208 1179 100 0 c#9 ebos.ebos#5.OUT 3136 1168 3328 1168 outhier.Out3.p
+w 3208 891 100 0 c#10 ebos.ebos#6.OUT 3136 880 3328 880 outhier.Out4.p
+w 3216 1779 100 0 Out1 ebos.ebos#3.OUT 3152 1776 3328 1776 outhier.Out1.p
+s 3360 224 100 0 file cmdGisInterlock
+[cell use]
+use ebis 2320 823 100 0 ebis#56
+xform 0 2448 896
+p 2352 752 100 0 1 ONAM:INTERLOCKED
+p 2352 784 100 0 1 ZNAM:CLEAR
+p 2432 816 100 1024 1 name:$(top)cmd:$(subsys):IlkBi4
+use ebis 2320 1111 100 0 ebis#55
+xform 0 2448 1184
+p 2352 1040 100 0 1 ONAM:INTERLOCKED
+p 2352 1072 100 0 1 ZNAM:CLEAR
+p 2432 1104 100 1024 1 name:$(top)cmd:$(subsys):IlkBi3
+use ebis 2320 1415 100 0 ebis#54
+xform 0 2448 1488
+p 2352 1344 100 0 1 ONAM:INTERLOCKED
+p 2352 1376 100 0 1 ZNAM:CLEAR
+p 2432 1408 100 1024 1 name:$(top)cmd:$(subsys):IlkBi2
+use ebis 2336 1719 100 0 ebis#53
+xform 0 2464 1792
+p 2368 1648 100 0 1 ONAM:INTERLOCKED
+p 2368 1680 100 0 1 ZNAM:CLEAR
+p 2448 1712 100 1024 1 name:$(top)cmd:$(subsys):IlkBi1
+use ebis 1024 967 100 0 ebis#47
+xform 0 1152 1040
+p 1056 896 100 0 1 ONAM:INTERLOCKED
+p 1056 928 100 0 1 ZNAM:CLEAR
+p 1136 960 100 1024 1 name:$(top)cmd:$(subsys):IlkDmd4
+use ebis 1024 1223 100 0 ebis#46
+xform 0 1152 1296
+p 1056 1152 100 0 1 ONAM:INTERLOCKED
+p 1056 1184 100 0 1 ZNAM:CLEAR
+p 1136 1216 100 1024 1 name:$(top)cmd:$(subsys):IlkDmd3
+use ebis 1024 1479 100 0 ebis#45
+xform 0 1152 1552
+p 1056 1408 100 0 1 ONAM:INTERLOCKED
+p 1056 1440 100 0 1 ZNAM:CLEAR
+p 1136 1472 100 1024 1 name:$(top)cmd:$(subsys):IlkDmd2
+use ebis 1024 1735 100 0 ebis#44
+xform 0 1152 1808
+p 1056 1664 100 0 1 ONAM:INTERLOCKED
+p 1056 1696 100 0 1 ZNAM:CLEAR
+p 1136 1728 100 1024 1 name:$(top)cmd:$(subsys):IlkDmd1
+use eborderC 528 -57 100 0 eborderC#28
+xform 0 2208 1248
+p 3104 96 100 768 -1 author:$Author: mbec $
+p 3328 144 200 768 -1 file:$RCSfile: cmdGisInterlock.sch,v $
+use inhier 672 1824 100 0 Demand1
+xform 0 784 1840
+use inhier 672 1568 100 0 Demand2
+xform 0 784 1584
+use inhier 672 1312 100 0 Demand3
+xform 0 784 1328
+use inhier 672 1056 100 0 Demand4
+xform 0 784 1072
+use outhier 3344 1760 100 0 Out1
+xform 0 3312 1776
+use outhier 3360 1456 100 0 Out2
+xform 0 3328 1472
+use outhier 3344 1152 100 0 Out3
+xform 0 3312 1168
+use outhier 3344 864 100 0 Out4
+xform 0 3312 880
+use ebos 2896 1719 100 0 ebos#3
+xform 0 3024 1808
+p 2928 1680 100 0 1 OMSL:supervisory
+p 2928 1616 100 0 1 ONAM:INTERLOCK
+p 2928 1648 100 0 1 ZNAM:CLEAR
+p 3008 1712 100 1024 1 name:$(top)cmd:$(subsys):Ilck1
+p 3152 1776 75 768 -1 pproc(OUT):PP
+use ebos 2896 1415 100 0 ebos#4
+xform 0 3024 1504
+p 2928 1376 100 0 1 OMSL:supervisory
+p 2928 1312 100 0 1 ONAM:INTERLOCK
+p 2928 1344 100 0 1 ZNAM:CLEAR
+p 3008 1408 100 1024 1 name:$(top)cmd:$(subsys):Ilck2
+p 3152 1472 75 768 -1 pproc(OUT):PP
+use ebos 2880 1111 100 0 ebos#5
+xform 0 3008 1200
+p 2912 1072 100 0 1 OMSL:supervisory
+p 2912 1008 100 0 1 ONAM:INTERLOCK
+p 2912 1040 100 0 1 ZNAM:CLEAR
+p 2992 1104 100 1024 1 name:$(top)cmd:$(subsys):Ilck3
+p 3136 1168 75 768 -1 pproc(OUT):PP
+use ebos 2880 823 100 0 ebos#6
+xform 0 3008 912
+p 2912 784 100 0 1 OMSL:supervisory
+p 2912 720 100 0 1 ONAM:INTERLOCK
+p 2912 752 100 0 1 ZNAM:CLEAR
+p 2992 816 100 1024 1 name:$(top)cmd:$(subsys):Ilck4
+p 3136 880 75 768 -1 pproc(OUT):PP
+use edfans 1920 1143 100 0 edfans#2
+xform 0 2048 1360
+p 1952 1088 100 768 1 OMSL:closed_loop
+p 2032 1136 100 1024 1 name:$(top)cmd:$(subsys):IlckFout
+p 2176 1424 75 768 -1 pproc(OUTA):PP
+p 2176 1392 75 768 -1 pproc(OUTB):PP
+p 2176 1360 75 768 -1 pproc(OUTC):PP
+p 2176 1328 75 768 -1 pproc(OUTD):PP
+use esels 1536 1047 100 0 esels#1
+xform 0 1680 1312
+p 1536 1008 100 0 1 SELM:High Signal
+p 1648 1040 100 1024 1 name:$(top)cmd:$(subsys):IlckDmd
+[comments]

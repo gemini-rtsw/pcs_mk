@@ -1,0 +1,14 @@
+#
+# PCS pvLoad file
+# 
+# Disables scanning of box status (and many other) records
+# so that pvLoad initialisations can take place without putting
+# RTR records into INVALID SCAN error state. This is in order to circumvent the
+# 'callback ring buffer full' problem.
+#
+# Disable the records by making the simFull record pretend to be in full
+# simulation mode. Take it out of 'simulation mode when pvLOad initialisation
+# is complete
+#
+double $(top)simFull	= 1;	
+

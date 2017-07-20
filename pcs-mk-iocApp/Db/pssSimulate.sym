@@ -1,0 +1,107 @@
+[symbol2]
+bbox 32 288 480 992
+port 176 736 100 1792 Vol4Coarse symbol 1 32 736 0
+port 176 768 100 1792 Vol3 symbol 1 32 768 0
+port 176 800 100 1792 Vol2 symbol 1 32 800 0
+port 176 832 100 1792 Vol1 symbol 1 32 832 0
+port 176 704 100 1792 Vol4Fine symbol 1 32 704 0
+port 176 672 100 1792 Vol5Coarse symbol 1 32 672 0
+port 176 640 100 1792 Vol5Fine symbol 1 32 640 0
+port 176 608 100 1792 Vol6Coarse symbol 1 32 608 0
+port 176 576 100 1792 Vol6Fine symbol 1 32 576 0
+port 176 544 100 1792 Vol7Coarse symbol 1 32 544 0
+port 176 512 100 1792 Vol7Fine symbol 1 32 512 0
+port 176 480 100 1792 Vol8Coarse symbol 1 32 480 0
+port 176 448 100 1792 Vol8Fine symbol 1 32 448 0
+port 176 416 100 1792 Vol9Coarse symbol 1 32 416 0
+port 176 384 100 1792 Vol9Fine symbol 1 32 384 0
+port 176 320 100 1792 SLNK symbol 1 32 320 0
+port 368 832 100 1792 sensor1 symbol 2 480 832 0
+port 368 800 100 1792 sensor2 symbol 2 480 800 0
+port 368 768 100 1792 sensor3 symbol 2 480 768 0
+port 368 736 100 1792 sensor4 symbol 2 480 736 0
+port 368 704 100 1792 sensor5 symbol 2 480 704 0
+port 368 672 100 1792 sensor6 symbol 2 480 672 0
+port 368 640 100 1792 sensor7 symbol 2 480 640 0
+port 368 608 100 1792 sensor8 symbol 2 480 608 0
+uniq 23
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 288 960 pssSimulate
+l 200 0 0 128 880 Simulate M1
+r 0 96 288 416 992
+v 0 32 736
+96 736
+_
+v 0 32 768
+96 768
+_
+v 0 32 800
+96 800
+_
+v 0 32 832
+96 832
+_
+v 0 32 704
+96 704
+_
+v 0 32 672
+96 672
+_
+v 0 32 640
+96 640
+_
+v 0 32 608
+96 608
+_
+v 0 32 576
+96 576
+_
+v 0 32 544
+96 544
+_
+v 0 32 512
+96 512
+_
+v 0 32 480
+96 480
+_
+v 0 32 448
+96 448
+_
+v 0 32 416
+96 416
+_
+v 0 32 384
+96 384
+_
+v 0 32 320
+96 320
+_
+v 0 416 832
+480 832
+_
+v 0 416 800
+480 800
+_
+v 0 416 768
+480 768
+_
+v 0 416 736
+480 736
+_
+v 0 416 704
+480 704
+_
+v 0 416 672
+480 672
+_
+v 0 416 640
+480 640
+_
+v 0 416 608
+480 608
+_
+[comments]

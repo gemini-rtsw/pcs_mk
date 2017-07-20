@@ -1,0 +1,120 @@
+[symbol2]
+bbox -80 320 544 1008
+port 384 352 100 1792 FLNK symbol 2 544 352 0
+port 384 384 100 1792 Axial6Fine symbol 2 544 384 0
+port 384 416 100 1792 Axial6Coarse symbol 2 544 416 0
+port 384 448 100 1792 Axial5Fine symbol 2 544 448 0
+port 384 480 100 1792 Axial5Coarse symbol 2 544 480 0
+port 384 512 100 1792 Axial4Fine symbol 2 544 512 0
+port 384 544 100 1792 Axial4Coarse symbol 2 544 544 0
+port 384 576 100 1792 Axial3Fine symbol 2 544 576 0
+port 384 608 100 1792 Axial3Coarse symbol 2 544 608 0
+port 384 640 100 1792 Axial2Fine symbol 2 544 640 0
+port 384 672 100 1792 Axial2Coarse symbol 2 544 672 0
+port 384 704 100 1792 Axial1Fine symbol 2 544 704 0
+port 384 736 100 1792 Axial1Coarse symbol 2 544 736 0
+port 384 768 100 1792 Lateral2Posn symbol 2 544 768 0
+port 384 800 100 1792 Lateral1Posn symbol 2 544 800 0
+port 384 832 100 1792 X-DefPosn symbol 2 544 832 0
+port 64 512 100 1792 SLNK symbol 1 -80 512 0
+port 64 576 100 1792 Axial_6 symbol 1 -80 576 0
+port 64 608 100 1792 Axial_5 symbol 1 -80 608 0
+port 64 640 100 1792 Axial_4 symbol 1 -80 640 0
+port 64 672 100 1792 Axial_3 symbol 1 -80 672 0
+port 64 704 100 1792 Axial_2 symbol 1 -80 704 0
+port 64 736 100 1792 Axial_1 symbol 1 -80 736 0
+port 64 768 100 1792 Lateral_2 symbol 1 -80 768 0
+port 64 800 100 1792 Lateral_1 symbol 1 -80 800 0
+port 64 832 100 1792 X-Definer symbol 1 -80 832 0
+port 64 448 100 1792 OIF symbol 1 -80 448 0
+uniq 23
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 200 0 0 144 864 Control
+l 200 0 0 64 912 Master Cylinder
+l 100 0 0 256 976 pssMasterCylinders
+r 0 -16 1008 480 320
+v 0 480 352
+544 352
+_
+v 0 480 384
+544 384
+_
+v 0 480 416
+544 416
+_
+v 0 480 448
+544 448
+_
+v 0 480 480
+544 480
+_
+v 0 480 512
+544 512
+_
+v 0 480 544
+544 544
+_
+v 0 480 576
+544 576
+_
+v 0 480 608
+544 608
+_
+v 0 480 640
+544 640
+_
+v 0 480 672
+544 672
+_
+v 0 480 704
+544 704
+_
+v 0 480 736
+544 736
+_
+v 0 480 768
+544 768
+_
+v 0 480 800
+544 800
+_
+v 0 480 832
+544 832
+_
+v 0 -80 512
+-16 512
+_
+v 0 -80 576
+-16 576
+_
+v 0 -80 608
+-16 608
+_
+v 0 -80 640
+-16 640
+_
+v 0 -80 672
+-16 672
+_
+v 0 -80 704
+-16 704
+_
+v 0 -80 736
+-16 736
+_
+v 0 -80 768
+-16 768
+_
+v 0 -80 800
+-16 800
+_
+v 0 -80 832
+-16 832
+_
+v 0 -80 448
+-16 448
+_
+[comments]

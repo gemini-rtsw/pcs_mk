@@ -1,0 +1,13 @@
+[symbol2]
+bbox 32 -32 352 256
+uniq 39
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 250 1 0 192 64 Status
+l 250 1 0 192 192 Motorised
+l 250 1 0 192 128 Valve
+l 100 1 0 192 0 iosMotValves
+r 0 32 -32 352 256
+[comments]

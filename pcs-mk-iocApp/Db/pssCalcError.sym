@@ -1,0 +1,111 @@
+[symbol2]
+bbox -224 576 368 1312
+port 240 864 100 1792 FLNK symbol 2 368 864 0
+port 240 928 100 1792 inPosition symbol 2 368 928 0
+port 240 1024 100 1792 RzError symbol 2 368 1024 0
+port 240 1056 100 1792 RyError symbol 2 368 1056 0
+port 240 1088 100 1792 RxError symbol 2 368 1088 0
+port 240 1120 100 1792 TzError symbol 2 368 1120 0
+port 240 1152 100 1792 TyError symbol 2 368 1152 0
+port 240 1184 100 1792 TxError symbol 2 368 1184 0
+port -96 608 100 1792 SLNK symbol 1 -224 608 0
+port -80 800 100 1792 RzPosition symbol 1 -224 800 0
+port -80 832 100 1792 RyPosition symbol 1 -224 832 0
+port -80 864 100 1792 RxPosition symbol 1 -224 864 0
+port -80 896 100 1792 TzPosition symbol 1 -224 896 0
+port -80 928 100 1792 TyPosition symbol 1 -224 928 0
+port -80 960 100 1792 TxPosition symbol 1 -224 960 0
+port -96 1024 100 1792 RzDemand symbol 1 -224 1024 0
+port -96 1056 100 1792 RyDemand symbol 1 -224 1056 0
+port -96 1088 100 1792 RxDemand symbol 1 -224 1088 0
+port -96 1120 100 1792 TzDemand symbol 1 -224 1120 0
+port -96 1152 100 1792 TyDemand symbol 1 -224 1152 0
+port -96 1184 100 1792 TxDemand symbol 1 -224 1184 0
+port -96 736 100 1792 OpenLoop symbol 1 -224 736 0
+port -96 704 100 1792 Clear symbol 1 -224 704 0
+port -96 672 100 1792 Disable symbol 1 -224 672 0
+port 208 800 100 1792 Open/ClosedLoop symbol 2 368 800 0
+uniq 21
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 -80 1232 CALCULATE POSITION ERROR
+l 100 0 0 144 1280 pssCalcError
+r 0 -160 1312 304 576
+v 0 304 864
+368 864
+_
+v 0 304 928
+368 928
+_
+v 0 304 1024
+368 1024
+_
+v 0 304 1056
+368 1056
+_
+v 0 304 1088
+368 1088
+_
+v 0 304 1120
+368 1120
+_
+v 0 304 1152
+368 1152
+_
+v 0 304 1184
+368 1184
+_
+v 0 -224 608
+-160 608
+_
+v 0 -224 800
+-160 800
+_
+v 0 -224 832
+-160 832
+_
+v 0 -224 864
+-160 864
+_
+v 0 -224 896
+-160 896
+_
+v 0 -224 928
+-160 928
+_
+v 0 -224 960
+-160 960
+_
+v 0 -224 1024
+-160 1024
+_
+v 0 -224 1056
+-160 1056
+_
+v 0 -224 1088
+-160 1088
+_
+v 0 -224 1120
+-160 1120
+_
+v 0 -224 1152
+-160 1152
+_
+v 0 -224 1184
+-160 1184
+_
+v 0 -224 736
+-160 736
+_
+v 0 -224 704
+-160 704
+_
+v 0 -224 672
+-160 672
+_
+v 0 304 800
+368 800
+_
+[comments]

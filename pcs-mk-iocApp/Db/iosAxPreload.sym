@@ -1,0 +1,13 @@
+[symbol2]
+bbox -128 0 192 288
+uniq 67
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 -48 32 iosAxPreload
+l 220 0 0 -64 160 Preload
+l 250 1 0 32 224 Axial
+l 250 1 0 32 96 I/O
+r 0 -128 0 192 288
+[comments]

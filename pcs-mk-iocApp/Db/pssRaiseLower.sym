@@ -1,0 +1,13 @@
+[symbol2]
+bbox 192 416 448 704
+uniq 0
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 288 432 pssRaiseLower
+l 150 0 0 224 624 Raise/
+l 150 0 0 336 624 Lower
+l 150 0 0 224 672 Auto
+r 0 192 704 448 416
+[comments]

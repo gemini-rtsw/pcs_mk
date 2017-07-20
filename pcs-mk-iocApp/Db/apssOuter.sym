@@ -1,0 +1,12 @@
+[symbol2]
+bbox -128 -64 128 64
+port 112 32 100 512 FLNK symbol 2 128 32 0
+port -112 32 100 0 SLNK symbol 1 -128 32 0
+uniq 1
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 -54 -5 apssOuter
+r 0 -128 -64 128 64
+[comments]

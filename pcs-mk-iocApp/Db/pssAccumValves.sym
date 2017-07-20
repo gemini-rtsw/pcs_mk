@@ -1,0 +1,11 @@
+[symbol2]
+bbox 352 512 800 800
+uniq 0
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 200 0 0 368 672 Accumulator Valves
+l 100 0 0 624 768 pssAccumValves
+r 0 352 800 800 512
+[comments]

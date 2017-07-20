@@ -1,0 +1,18 @@
+[symbol2]
+bbox -80 -64 160 32
+port 128 -16 100 1792 VAL symbol 2 160 -32 0
+port 128 16 100 1792 FLNK symbol 2 160 0 0
+uniq 20
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 -64 -16 cmdFigure
+r 0 -80 32 96 -64
+v 0 96 -32
+160 -32
+_
+v 0 96 0
+160 0
+_
+[comments]

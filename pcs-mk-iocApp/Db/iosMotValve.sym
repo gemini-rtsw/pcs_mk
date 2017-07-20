@@ -1,0 +1,14 @@
+[symbol2]
+bbox 32 0 288 256
+uniq 39
+[tools]
+[attributes]
+p 144 48 100 0 -1 seta:box nnn
+p 144 14 100 0 -1 setb:type ANB
+[layers]
+<symbol>
+l 100 0 0 96 96 iosMotValve
+l 100 0 0 96 176 Valve Status
+l 100 0 0 112 208 Motorised
+r 0 32 256 288 0
+[comments]

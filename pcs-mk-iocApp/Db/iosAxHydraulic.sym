@@ -1,0 +1,13 @@
+[symbol2]
+bbox -160 -192 160 96
+uniq 5
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 1 0 0 -160 iosAxHydraulic
+l 250 1 0 0 32 Axial
+l 250 1 0 0 -32 Hydraulic
+l 250 1 0 0 -96 I/O
+r 0 -160 -192 160 96
+[comments]

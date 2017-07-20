@@ -1,0 +1,96 @@
+[symbol2]
+bbox -96 352 544 864
+port 416 736 100 1792 M1movFLNK symbol 2 544 736 0
+port 16 544 100 1792 OIF symbol 1 -96 544 0
+port 416 544 100 1792 M2-limit symbol 2 544 544 0
+port 416 608 100 1792 M1-limit symbol 2 544 608 0
+port 32 448 100 1792 M2Slink symbol 1 -96 448 0
+port 32 512 100 1792 M1Slink symbol 1 -96 512 0
+port 416 704 100 1792 M2moving symbol 2 544 704 0
+port 416 768 100 1792 M1moving symbol 2 544 768 0
+port 32 768 100 1792 M1DmdIn symbol 1 -96 768 0
+port 32 640 100 1792 Ch1SolIn symbol 1 -96 640 0
+port 32 704 100 1792 M2DmdIn symbol 1 -96 704 0
+port 32 576 100 1792 Ch2SolIn symbol 1 -96 576 0
+port 416 640 100 1792 M1+limit symbol 2 544 640 0
+port 416 576 100 1792 M2+limit symbol 2 544 576 0
+port 416 512 100 1792 M1posn symbol 2 544 512 0
+port 400 480 100 1792 M1posnErr symbol 2 544 480 0
+port 416 448 100 1792 M2posn symbol 2 544 448 0
+port 400 416 100 1792 M2posnErr symbol 2 544 416 0
+port 32 480 100 1792 M1Flink symbol 2 -96 480 0
+port 32 416 100 1792 M2Flink symbol 2 -96 416 0
+port 32 608 100 1792 Ch1SLNK symbol 1 -96 608 0
+uniq 3
+[tools]
+[attributes]
+p -16 382 100 0 1 set:box nnn
+[layers]
+<symbol>
+l 100 0 0 400 832 pssMcb
+l 200 0 0 64 800 Motor control
+r 0 -32 864 480 352
+v 0 480 736
+544 736
+_
+v 0 -96 544
+-32 544
+_
+v 0 480 544
+544 544
+_
+v 0 480 608
+544 608
+_
+v 0 -96 448
+-32 448
+_
+v 0 -96 512
+-32 512
+_
+v 0 480 704
+544 704
+_
+v 0 480 768
+544 768
+_
+v 0 -96 768
+-32 768
+_
+v 0 -96 640
+-32 640
+_
+v 0 -96 704
+-32 704
+_
+v 0 -96 576
+-32 576
+_
+v 0 480 640
+544 640
+_
+v 0 480 576
+544 576
+_
+v 0 480 512
+544 512
+_
+v 0 480 480
+544 480
+_
+v 0 480 448
+544 448
+_
+v 0 480 416
+544 416
+_
+v 0 -32 480
+-96 480
+_
+v 0 -32 416
+-96 416
+_
+v 0 -96 608
+-32 608
+_
+[comments]

@@ -1,0 +1,60 @@
+[symbol2]
+bbox 384 224 896 704
+port 496 320 100 1792 OIF symbol 1 384 320 0
+port 752 288 100 1792 FLNK symbol 2 896 288 0
+port 752 384 100 1792 lat2Moving symbol 2 896 384 0
+port 752 448 100 1792 lat1Moving symbol 2 896 448 0
+port 752 512 100 1792 xDefMoving symbol 2 896 512 0
+port 496 288 100 1792 SLNK symbol 1 384 288 0
+port 528 384 100 1792 Lateral_2 symbol 1 384 384 0
+port 528 448 100 1792 Lateral_1 symbol 1 384 448 0
+port 528 512 100 1792 X-Definer symbol 1 384 512 0
+port 752 480 100 1792 xDefPosn symbol 2 896 480 0
+port 752 416 100 1792 lat1Posn symbol 2 896 416 0
+port 752 352 100 1792 lat2Posn symbol 2 896 352 0
+uniq 9
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 200 0 0 528 560 Cylinders
+l 200 0 0 480 608 Lateral Master
+l 100 0 0 656 672 pssLateralMCs
+r 0 448 704 832 224
+v 0 384 320
+448 320
+_
+v 0 832 288
+896 288
+_
+v 0 832 384
+896 384
+_
+v 0 832 448
+896 448
+_
+v 0 832 512
+896 512
+_
+v 0 384 288
+448 288
+_
+v 0 384 384
+448 384
+_
+v 0 384 448
+448 448
+_
+v 0 384 512
+448 512
+_
+v 0 832 480
+896 480
+_
+v 0 832 416
+896 416
+_
+v 0 832 352
+896 352
+_
+[comments]

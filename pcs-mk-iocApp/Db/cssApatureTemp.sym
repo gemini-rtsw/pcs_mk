@@ -1,0 +1,12 @@
+[symbol2]
+bbox 32 0 336 256
+uniq 39
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 150 0 0 64 96 Temperatures
+l 150 0 0 64 160 Apature Plate
+l 100 0 0 160 224 cssApatureTemp
+r 0 32 256 336 0
+[comments]

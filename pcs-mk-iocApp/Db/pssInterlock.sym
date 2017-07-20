@@ -1,0 +1,12 @@
+[symbol2]
+bbox 192 416 448 704
+uniq 0
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 150 0 0 256 576 Actions
+l 150 0 0 240 640 Interlock
+l 100 0 0 288 432 pssInterlock
+r 0 192 704 448 416
+[comments]

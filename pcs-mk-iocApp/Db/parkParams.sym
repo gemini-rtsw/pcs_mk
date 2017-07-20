@@ -1,0 +1,9 @@
+[symbol2]
+bbox -112 -64 112 64
+uniq 67
+[tools]
+[attributes]
+[layers]
+<symbol>
+r 0 -112 -64 112 64
+l 100 0 0 -60 -5 parkParams

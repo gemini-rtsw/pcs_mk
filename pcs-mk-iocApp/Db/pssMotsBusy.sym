@@ -1,0 +1,12 @@
+[symbol2]
+bbox 384 480 736 672
+uniq 0
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 150 0 0 416 512 Busy
+l 150 0 0 416 576 Motors 
+l 100 0 0 576 640 pssMotsBusy
+r 0 384 480 736 672
+[comments]

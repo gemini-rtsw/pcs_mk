@@ -1,0 +1,13 @@
+#
+# PCS pvLoad file
+# 
+# Enables scanning of box status (and many other) records
+# after pvLoad initialisations has taken place. This is in order to 
+# circumvent the 'callback ring buffer full' problem.
+#
+# Records are disabled by making the simFull record pretend to be in full
+# simulation mode. It is taken out of 'simulation mode when pvLoad 
+# initialisation is complete
+#
+double $(top)simFull	= 0;	# Go out of simulation mode
+

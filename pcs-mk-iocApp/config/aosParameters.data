@@ -1,0 +1,16 @@
+#
+# active optics parameters
+#
+
+float $(top)aoSlowLoop.A	= 1.0;	# Zernike scaling factor
+float $(top)aoFastLoop.C	= 20.0;	# Mirror polishing shop temperature
+long  $(top)aoFastLoop.D	= 10;	# Force reduction loop limit
+float $(top)aoFastLoop.E	= 1.1;	# Force margin K
+float $(top)aoFastLoop.F	= 100.0;# Net force "zero" tolerance
+float $(top)aoFastLoop.G	= 10.0;	# Net moment "zero" tolerance
+float $(top)aoMoving.A		= 2;	# In Position force tolerance
+long  $(top)aoMoving.B		= 3;	# Num out-of-tolerance actuators allowed
+
+float $(top)aos:simFeedback	= 0.9;	# Load Cell simulator feedback
+float $(top)aos:simFactor	= 1.0;	# Load Cell simulator gain
+

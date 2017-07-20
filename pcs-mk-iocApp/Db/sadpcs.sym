@@ -1,0 +1,9 @@
+[symbol2]
+bbox -304 -264 304 264
+uniq 1
+[tools]
+[attributes]
+[layers]
+<symbol>
+r 0 -304 -264 304 264
+l 100 0 0 -18 -12 sadpcs

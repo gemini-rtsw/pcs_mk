@@ -1,0 +1,11 @@
+[symbol2]
+bbox -192 0 224 224
+uniq 10
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 64 192 tmsRadPanels
+l 200 0 0 -160 128 Radiation Panels
+r 0 -192 224 224 0
+[comments]

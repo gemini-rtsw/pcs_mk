@@ -1,0 +1,13 @@
+[symbol2]
+bbox 192 416 448 704
+uniq 0
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 288 432 pssLoadCells
+l 200 0 0 224 640 Hydraulic
+l 200 0 0 272 576 Load
+l 200 0 0 256 512 Cells
+r 0 192 704 448 416
+[comments]

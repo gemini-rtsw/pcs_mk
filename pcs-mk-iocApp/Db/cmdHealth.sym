@@ -1,0 +1,10 @@
+[symbol2]
+bbox -112 -80 112 80
+uniq 20
+[tools]
+[attributes]
+[layers]
+<symbol>
+l 100 0 0 -32 -16 cmdHealth
+r 0 -104 -72 104 72
+[comments]

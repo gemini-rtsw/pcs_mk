@@ -1,0 +1,153 @@
+[schematic2]
+uniq 30
+[tools]
+[detail]
+w 1998 2066 100 0 n#27 hwin.hwin#28.in 1904 2064 2128 2064 eais.eais#29.INP
+w 792 1026 100 0 n#23 hwin.hwin#5.in 736 1024 896 1024 eais.eais#20.INP
+w 792 530 100 0 n#22 hwin.hwin#6.in 736 528 896 528 eais.eais#24.INP
+w 2024 532 100 0 n#16 hwin.hwin#4.in 1968 528 2128 528 eais.eais#26.INP
+w 2024 1028 100 0 n#14 hwin.hwin#3.in 1968 1024 2128 1024 eais.eais#25.INP
+w 2024 1524 100 0 n#12 hwin.hwin#2.in 1968 1520 2128 1520 eais.eais#11.INP
+w 792 1428 100 0 n#10 hwin.hwin#1.in 736 1424 896 1424 eais.eais#9.INP
+w 830 2066 100 0 n#8 hwin.hwin#0.in 736 2064 960 2064 eais.eais#7.INP
+s 2704 96 100 0 John Maclean
+s 2704 32 100 0 RGO Cambridge
+s 2944 96 100 0 File: iosAxGenIoAna
+s 2928 32 100 0 Axial node box general analogue I/O
+[cell use]
+use eais 920 424 100 0 eais#24
+xform 0 1024 496
+p 960 398 100 0 1 DTYP:CANbus
+p 960 334 100 0 1 EGU:Volts
+p 960 302 100 0 1 EGUF:6.2
+p 960 270 100 0 1 EGUL:-6.2
+p 1152 302 100 0 1 HOPR:6.2
+p 1152 270 100 0 1 LOPR:-6.2
+p 864 398 100 0 0 LOW:0.0000000e+00
+p 1152 334 100 0 1 PREC:3
+p 960 366 100 0 1 SCAN:I/O Intr
+p 896 574 100 0 1 name:$(top)$(type)$(box):SpareAi2
+use eais 920 920 100 0 eais#20
+xform 0 1024 992
+p 960 894 100 0 1 DTYP:CANbus
+p 960 830 100 0 1 EGU:Volts
+p 960 798 100 0 1 EGUF:6.2
+p 960 766 100 0 1 EGUL:-6.2
+p 1152 798 100 0 1 HOPR:6.2
+p 1152 766 100 0 1 LOPR:-6.2
+p 864 894 100 0 0 LOW:0.0000000e+00
+p 1152 830 100 0 1 PREC:3
+p 960 862 100 0 1 SCAN:I/O Intr
+p 896 1070 100 0 1 name:$(top)$(type)$(box):SpareAi1
+use eais 984 1960 100 0 eais#7
+xform 0 1088 2032
+p 1024 1934 100 0 1 DTYP:CANbus
+p 1024 1870 100 0 1 EGU:C
+p 1024 1806 100 0 1 EGUF:80.52
+p 1024 1838 100 0 1 EGUL:-80.52
+p 1024 1710 100 0 1 PREC:2
+p 1024 1902 100 0 1 SCAN:I/O Intr
+p 1024 1774 100 0 1 SIML:$(top)simFull
+p 1024 1742 100 0 1 SIOL:$(top)temperature
+p 960 2110 100 0 1 name:$(top)$(type)$(box):ExtTemp1
+use eais 920 1320 100 0 eais#9
+xform 0 1024 1392
+p 960 1294 100 0 1 DTYP:CANbus
+p 960 1230 100 0 1 EGU:psi
+p 1120 1200 100 0 1 EGUF:91.14
+p 960 1198 100 0 1 EGUL:-91.14
+p 1088 1166 100 0 1 HOPR:64
+p 960 1166 100 0 1 LOPR:0
+p 1088 1230 100 0 1 PREC:3
+p 960 1262 100 0 1 SCAN:I/O Intr
+p 960 1134 100 0 1 SIML:$(top)simFull
+p 896 1470 100 0 1 name:$(top)$(type)$(box):JocPressure
+use eais 2152 1416 100 0 eais#11
+xform 0 2256 1488
+p 2192 1390 100 0 1 DTYP:CANbus
+p 2192 1326 100 0 1 EGU:C
+p 2352 1294 100 0 1 EGUF:130.61
+p 2192 1294 100 0 1 EGUL:-30.01
+p 2352 1168 100 0 1 HHSV:MAJOR
+p 2192 1200 100 0 1 HIGH:50
+p 2192 1168 100 0 1 HIHI:60
+p 2352 1262 100 0 1 HOPR:130
+p 2352 1200 100 0 1 HSV:MINOR
+p 2192 1262 100 0 1 LOPR:-25
+p 2192 1232 100 0 1 LOW:0
+p 2352 1232 100 0 1 LSV:MINOR
+p 2352 1326 100 0 1 PREC:1
+p 2192 1358 100 0 1 SCAN:I/O Intr
+p 2128 1566 100 0 1 name:$(top)$(type)$(box):boxAirTemp
+use eais 2152 920 100 0 eais#25
+xform 0 2256 992
+p 2192 894 100 0 1 DTYP:CANbus
+p 2192 830 100 0 1 EGU:C
+p 2352 798 100 0 1 EGUF:130.61
+p 2192 798 100 0 1 EGUL:-30.01
+p 2352 672 100 0 1 HHSV:MAJOR
+p 2192 704 100 0 1 HIGH:50
+p 2192 672 100 0 1 HIHI:60
+p 2352 766 100 0 1 HOPR:130
+p 2352 704 100 0 1 HSV:MINOR
+p 2192 766 100 0 1 LOPR:-25
+p 2192 736 100 0 1 LOW:-10
+p 2352 736 100 0 1 LSV:MINOR
+p 2352 830 100 0 1 PREC:1
+p 2192 862 100 0 1 SCAN:I/O Intr
+p 2128 1070 100 0 1 name:$(top)$(type)$(box):coolPlateTemp
+use eais 2152 424 100 0 eais#26
+xform 0 2256 496
+p 2192 398 100 0 1 DTYP:CANbus
+p 2192 334 100 0 1 EGU:C
+p 2352 302 100 0 1 EGUF:130.61
+p 2192 302 100 0 1 EGUL:-30.01
+p 2352 176 100 0 1 HHSV:MAJOR
+p 2192 208 100 0 1 HIGH:50
+p 2192 176 100 0 1 HIHI:70
+p 2352 270 100 0 1 HOPR:130
+p 2352 208 100 0 1 HSV:MINOR
+p 2192 270 100 0 1 LOPR:-25
+p 2192 240 100 0 1 LOW:-10
+p 2352 240 100 0 1 LSV:MINOR
+p 2352 334 100 0 1 PREC:1
+p 2192 366 100 0 1 SCAN:I/O Intr
+p 2128 574 100 0 1 name:$(top)$(type)$(box):JocumaticTemp
+use eais 2152 1960 100 0 eais#29
+xform 0 2256 2032
+p 2192 1934 100 0 1 DTYP:CANbus
+p 2192 1870 100 0 1 EGU:C
+p 2192 1806 100 0 1 EGUF:60
+p 2192 1838 100 0 1 EGUL:-60
+p 2192 1710 100 0 1 PREC:2
+p 2192 1902 100 0 1 SCAN:I/O Intr
+p 2192 1774 100 0 1 SIML:$(top)simFull
+p 2192 1742 100 0 1 SIOL:$(top)temperature
+p 2128 2110 100 0 1 name:$(top)$(type)$(box):ExtDiffTemp
+use hwin 568 2024 100 0 hwin#0
+xform 0 640 2064
+p 240 2046 100 0 -1 val(in):CAN#$(type)$(box)ExtTemp_1
+use hwin 568 1384 100 0 hwin#1
+xform 0 640 1424
+p 240 1406 100 0 -1 val(in):CAN#$(type)$(box)JocPressure
+use hwin 1800 1480 100 0 hwin#2
+xform 0 1872 1520
+p 1472 1502 100 0 -1 val(in):CAN#$(type)$(box)IntAirTemp
+use hwin 1800 984 100 0 hwin#3
+xform 0 1872 1024
+p 1472 1022 100 0 -1 val(in):CAN#$(type)$(box)PlateTemp
+use hwin 1800 488 100 0 hwin#4
+xform 0 1872 528
+p 1472 526 100 0 -1 val(in):CAN#$(type)$(box)JocTemp
+use hwin 568 984 100 0 hwin#5
+xform 0 640 1024
+p 240 1006 100 0 -1 val(in):CAN#$(type)$(box)SpareAi_1
+use hwin 568 488 100 0 hwin#6
+xform 0 640 528
+p 240 510 100 0 -1 val(in):CAN#$(type)$(box)SpareAi_2
+use hwin 1736 2024 100 0 hwin#28
+xform 0 1808 2064
+p 1472 2096 100 0 -1 val(in):CAN#$(type)$(box)ExtDiffTemp
+use bc200tr 112 -184 -100 0 frame
+xform 0 1792 1120
+[comments]
