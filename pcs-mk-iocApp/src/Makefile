@@ -31,6 +31,7 @@ pcs-mk-ioc_DBD += timelib.dbd
 pcs-mk-ioc_DBD += slalib.dbd
 pcs-mk-ioc_DBD += symb.dbd
 pcs-mk-ioc_DBD += listAlarmRecords.dbd
+pcs-mk-ioc_DBD += menuScan.dbd 
 pcs-mk-ioc_DBD += pcs.dbd 
 
 # Add all the support libraries used by this IOC
