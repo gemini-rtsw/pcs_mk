@@ -1,16 +1,88 @@
-$(LINUX_ONLY)#!${INSTALL}/bin/${ARCH}/pcs-mk-ioc
+$(LINUX_ONLY)#!${INSTALL}/bin/${ARCH}/pcs-cp-ioc
 
 cd ${INSTALL}
 
 ## Register all support components
-dbLoadDatabase("dbd/pcs-mk-ioc.dbd")
-pcs_mk_ioc_registerRecordDeviceDriver(pdbbase)
+dbLoadDatabase("dbd/pcs-cp-ioc.dbd")
+pcs_cp_ioc_registerRecordDeviceDriver(pdbbase)
 
 ## Load record instances
-#dbLoadTemplate("db/pcs-mk-ioc.substitutions")
-#dbLoadRecords("db/pcs-mk-ioc.db", "user=rrojas")
+#dbLoadTemplate("db/pcs-cp-ioc.substitutions")
+#dbLoadRecords("db/pcs-cp-ioc.db", "user=rrojas")
+
+dbLoadRecords("db/iocAdminRTEMS.db"," IOC=m1,TODFORMAT=%m/%d/%Y %H:%M:%S")
+dbLoadRecords("db/m1.db","top=m1:,pcs=m1:")
+dbLoadRecords("db/sadtop.db","top=m1:,pcs=m1:")
+
+# Configure BANCOMM card
+# - set the bc635 Time Provider priority to something other than the default
+# or set it to a negative value to disable the bc635 Time Provider
+# Must be called before BCconfigure
+bc635TimeSetTpPrio (50)
+# - Master ? Simulate ? intPerSecond, intPerTick, timeOffset (microsec)
+BCconfigure (1, 0, 80, 1, 0)
+
+ipacAddVIPC610 "0x6000"
+
+t810Create "can1", 0, 0, 0xb0, 50
+t810Create "can2", 0, 1, 50
+t810Create "can3", 0, 2, 50
+t810Create "can4", 0, 3, 50
+t810Create "can5", 1, 0, 50
+t810Create "can6", 1, 1, 50
+t810Create "can7", 1, 2, 50
+t810Create "can8", 1, 3, 50
+
+gemSetLogLevel 6
+
+#Configure the Xycom 240 for our base address
+drvXy240Config(1, 32, 0xd000)
+
+aosBoot()
+pssBoot()
+
+
+iocLogDisable=0
 
 iocInit
+
+pssLoadSimMatricies "./data/mVtP.mat","./data/mPtS.mat"
+pssLoadPosnToVolMatrix "./data/mPtV.mat"
+pssLoadSensorMatricies "./data/mStP.mat","./data/mSensorLUT.mat"
+
+readMatricies();
+
+pvload, "./data/PCSinit.data","top=m1:,version=."
+pvload, "./data/pssParameters.data","top=m1:,version=."
+pvload, "./data/pssOffsets.data","top=m1:,version=."
+pvload, "./data/pssOutputParams.data","top=m1:,version=."
+pvload, "./data/pssMotValves.data","top=m1:,version=."
+pvload, "./data/pssPressureSensors.data","top=m1:,version=."
+pvload, "./data/css.data","top=m1:,version=."
+pvload, "./data/apssParameters.data","top=m1:,version=."
+pvload, "./data/tmsParameters.data","top=m1:,version=."
+pvload, "./data/aosParameters.data","top=m1:,version=."
+pvload, "./data/iosBoxInit.data","top=m1:,version=."
+pvload, "./data/execIlkInit.data","top=m1:,version=."
+pvload, "./data/pssCmdInit.data","top=m1:,version=."
+pvload, "./data/parkParameters.data","top=m1:,version=."
+pvload, "./data/lateralOffsets.data","top=m1:,version=."
+pvload, "./data/pnuPidLoopsOff.data","top=m1:,version=."
+pvload, "./data/pnuPidParameters.data","top=m1:,version=."
+pvload, "./data/pssHydLoadCellSim.data","top=m1:,version=."
+
+
+pvload, "./data/pssMotValvesDef.data","top=m1:,version=."
+
+
+#seq &timeSeq "sys=m1:"
+seq &cmdReadLut "top=m1:"
+seq &cmdInit "top=m1:"
+seq &cmdPark "top=m1:, priority=201"
+seq &pssRaiseLower "top=m1:, priority=200"
+seq &aoControl "top=m1:, priority=200"
+seq &apssControl "top=m1:"
+
 
 ## Start any sequence programs
 #seq(sncxxx, "user=rrojas")
