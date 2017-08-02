@@ -338,6 +338,8 @@ ss pssRaiseLower {
 			gemLogMsg(GEMLOG_DEBUG,"PSS - Initialised\n");
 			retracted = FALSE;
 		    	inFillPosition = FALSE;
+			posSrc = PSS_NOP;
+			pvPut(posSrc);
 		    } state idle
 	}
 	
