@@ -4,8 +4,8 @@ cd ${INSTALL}
 epicsEnvSet("IOCSH_PS1","pcs-mk-ioc> ")
 
 ## Register all support components
-dbLoadDatabase("dbd/pcs-cp-ioc.dbd")
-pcs_cp_ioc_registerRecordDeviceDriver(pdbbase)
+dbLoadDatabase("dbd/pcs-mk-ioc.dbd")
+pcs_mk_ioc_registerRecordDeviceDriver(pdbbase)
 
 ## Load record instances
 
@@ -100,3 +100,5 @@ seq &cmdPark "top=m1:, priority=98"
 seq &pssRaiseLower "top=m1:, priority=97"
 seq &aoControl "top=m1:, priority=97"
 seq &apssControl "top=m1:"
+
+dbpf m1:pss:raiseLower Lower
