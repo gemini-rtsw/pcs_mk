@@ -894,15 +894,18 @@ ss cmdPark {
 
       when (pssStatus == RAISE_LOWER_COARSE_POSITIONING) {
       /* time to switch the APSS to SERVO mode */
-	 strncpy(parkMess, "PCS - setting APSS to SERVO", MAX_STRING_SIZE);
+	 %%strncpy(parkMess, "PCS - setting APSS to SERVO", MAX_STRING_SIZE);
+         pvPut(parkMess);
    	 bagMode = APSS_SERVO;
    	 pvPut(bagMode);
+	 %%epicsThreadSleep(1.0);
       } state raising
 
       when ((pssStatus == RAISE_LOWER_FINE_POSITIONING) || (pssStatus == RAISE_LOWER_READY)) {
       /* raised */
       /* switch the APSS to SERVO mode, just in case the unpark command was given while already unparked (REL-770, FR-30771) */
-	 strncpy(parkMess, "PCS - setting APSS to SERVO", MAX_STRING_SIZE);
+	 %%strncpy(parkMess, "PCS - setting APSS to SERVO", MAX_STRING_SIZE);
+         pvPut(parkMess);
    	 bagMode = APSS_SERVO;
    	 pvPut(bagMode);
       } state inflating
