@@ -18,4 +18,4 @@ short $(top)MCB032:M2:engMode = 0;
 short $(top)MCB035:M2:engMode = 0;
 short $(top)MCB036:M1:engMode = 0;
 short $(top)pss:openLoop      = 0; 	# closed loop
-short $(top)pss:motEnable     = 1;	# enable motors
+#short $(top)pss:motEnable     = 1;	# enable motors
