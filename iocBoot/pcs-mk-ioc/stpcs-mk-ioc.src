@@ -1,6 +1,9 @@
 $(LINUX_ONLY)#!${INSTALL}/bin/${ARCH}/pcs-mk-ioc
 
 cd ${INSTALL}
+epicsEnvSet("EPICS_TIMEZONE", "HST::600:0:0")
+zoneset("HST10HST10")
+#zoneset("EST5EDT")
 epicsEnvSet("IOCSH_PS1","pcs-mk-ioc> ")
 
 ## Register all support components
