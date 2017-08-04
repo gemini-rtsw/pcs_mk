@@ -1,0 +1,6 @@
+*.bak
+O.*
+db
+dbd
+bin
+data
