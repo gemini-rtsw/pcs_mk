@@ -121,7 +121,7 @@ long apssBagCtrl(struct subRecord *psub, long (*process)()) {
     double newError=0, Kp=0, Ki=0, newDemand=0, deltaT=0, deltaE, deltaD;
     epicsTimeStamp startTime;           /* system time at start of task     */
    
-    if (apssDebug) printf("apssBagCtrl:scheme=%d", (int) psub->c);
+    if (apssDebug) printf("apssBagCtrl:scheme=%d\n", (int) psub->c);
     
     switch ((int)psub->c) {
     	case 0:
@@ -148,23 +148,28 @@ long apssBagCtrl(struct subRecord *psub, long (*process)()) {
 	    return -1;
     }
     
+    /* TODO: mrippa 20170824 N.B. Fix this to have an accurate deltaT in seconds.
+     * This control loop is a 1 second loop, so the sensible value for deltaT here is 1.
+     *
+     * If the sample rate of this loop should change, this would break.
+     * The proper fix is to calculte the real deltaT using nanoseconds precision
+     * available in the epicsTimeStamp structure.
+     * */
     epicsTimeGetCurrent(&startTime); 
     timeNow = startTime.secPastEpoch;
     if (timeNow > lastTime) {
     	deltaT = timeNow - lastTime;
     } else {
-    	/* Tick counter overflowed */
-    	/* deltaT = (unsigned long)(0xffffffff) - lastTime; */
-    	deltaT += timeNow + 1;
+    	deltaT = 1; /*Only works for Fs=1 Hz*/ 
     }
-    /* deltaT = deltaT / sysClkRateGet(); */
+
     if (apssDebug) errlogPrintf("timeNow=%d lastTime=%d deltaT=%g\n", (int)timeNow, (int)lastTime, deltaT);
     
     switch ((int) psub->g) {
 	case APSS_DEFLATE:
 	    newDemand = psub->lolo;
 	    currentlyServoing = FALSE;
-	    if (apssDebug) printf("apssBagCtrl: APSS_DEFLATE ");
+	    if (apssDebug) printf("apssBagCtrl: APSS_DEFLATE\n");
 	    break;
 
 	case APSS_SERVO:
@@ -180,9 +185,16 @@ long apssBagCtrl(struct subRecord *psub, long (*process)()) {
 	    	}
 	    	deltaD = Kp * deltaE + Ki * newError * deltaT;
 	    	if (deltaD > psub->i) {
+                    printf("apssBagCtrl: CLAMPING! excursion of %g exceeded max limit of %g\n", deltaD, psub->i);
 	    	    deltaD = psub->i;
 	    	}
-	    	if (apssDebug) printf("apssBagCtrl: APSS_SERVO deltaE=%g ROClimit=%g deltaD=%g", deltaE, psub->i, deltaD);
+                
+                if (deltaD < -1*(psub->i) ) {
+                    printf("apssBagCtrl: CLAMPING! excursion of %g exceeded Negative max limit of %g\n", deltaD, psub->i );
+	    	    deltaD = -1*(psub->i);
+                }
+	    	
+                if (apssDebug) printf("apssBagCtrl: APSS_SERVO deltaE=%g ROClimit=%g deltaD=%g\n", deltaE, psub->i, deltaD);
 	    	
 	    	/* Inflate starting from zero */
 	    	if (lastDemand < 0) lastDemand = 0;
@@ -196,13 +208,13 @@ long apssBagCtrl(struct subRecord *psub, long (*process)()) {
 	case APSS_FREEZE:
 	    newDemand = lastDemand;
 	    currentlyServoing = FALSE;
-	    if (apssDebug) printf("apssBagCtrl: APSS_FREEZE ");
+	    if (apssDebug) printf("apssBagCtrl: APSS_FREEZE\n ");
 	    break;
 
 	case APSS_MANUAL:
 	    newDemand = psub->h;
 	    currentlyServoing = FALSE;
-	    if (apssDebug) printf("apssBagCtrl: APSS_MANUAL ");
+	    if (apssDebug) printf("apssBagCtrl: APSS_MANUAL\n ");
  	    /* catch lo and hi demands */
 	    if (newDemand < psub->lolo) newDemand = psub->lolo;
 	    else if (newDemand > psub->hihi) newDemand = psub->hihi;
@@ -226,4 +238,5 @@ long apssBagCtrl(struct subRecord *psub, long (*process)()) {
     return 0;
 }
 epicsRegisterFunction(apssBagCtrl);
+epicsExportAddress(int, apssDebug);
 
