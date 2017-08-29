@@ -1,5 +1,5 @@
 [schematic2]
-uniq 40
+uniq 41
 [tools]
 [detail]
 w 3011 648 100 0 n#1 junction 3008 592 3008 704 2064 704 2064 928 2272 928 ecalcs.ecalcs#169.INPL
@@ -41,11 +41,12 @@ w 1427 563 100 0 n#34 hwin.hwin#19.in 1424 560 1424 560 eseqs.definitionseq.DOL2
 w 768 451 100 0 n#35 ecad20.ecad20#64.STLK 704 448 832 448 efanouts.efanouts#58.SLNK
 w 1427 243 100 0 n#36 hwin.hwin#61.in 1424 240 1424 240 eseqs.definitionseq.SDIS
 w 1427 595 100 0 n#37 hwin.hwin#125.in 1424 592 1424 592 eseqs.definitionseq.DOL1
-w 1754 1282 -100 0 n#38 eseqs.eseqs#114.LNK1 1744 1280 1888 1280 hwout.hwout#194.outp
-w 1754 1250 -100 0 n#2 eseqs.eseqs#114.LNK2 1744 1248 1816 1248 1816 592 junction
-w 1754 466 -100 0 n#2 eseqs.definitionseq.LNK5 1744 464 2288 464 2288 592 junction
-w 1754 1154 -100 0 n#38 eseqs.eseqs#114.LNK5 1744 1152 1872 1152 1872 1280 junction
-w 1112 501 -100 0 n#39 efanouts.efanouts#58.LNK2 1072 496 1152 496 1152 272 1424 272 eseqs.definitionseq.SLNK
+w 1816 1283 100 0 n#38 eseqs.eseqs#114.LNK1 1744 1280 1888 1280 hwout.hwout#194.outp
+w 1780 1251 100 0 n#2 eseqs.eseqs#114.LNK2 1744 1248 1816 1248 1816 592 junction
+w 2016 467 100 0 n#2 eseqs.definitionseq.LNK5 1744 464 2288 464 2288 592 junction
+w 1808 1155 100 0 n#38 eseqs.eseqs#114.LNK5 1744 1152 1872 1152 1872 1280 junction
+w 1112 499 100 0 n#39 efanouts.efanouts#58.LNK2 1072 496 1152 496 1152 272 1424 272 eseqs.definitionseq.SLNK
+w 1082 466 -100 0 n#40 efanouts.efanouts#58.LNK3 1072 464 1088 464 1088 120 1104 120 hwoutl.hwoutl#204.outp
 s 2496 864 100 0 pss is in position
 s 2496 896 100 0 command is received and stays busy until
 s 2496 928 100 0 CAR is busy for at least 2 seconds after
@@ -236,4 +237,7 @@ p 832 606 100 0 -1 name:$(top)exec:definitionfan
 use ecars 2680 312 -100 0 definitionC
 xform 0 2816 480
 p 2720 654 100 0 -1 name:$(top)definitionC
+use hwoutl 1104 48 100 0 hwoutl#204
+xform 0 1296 96
+p 1202 111 100 0 -1 val(outp):$(top)pss:posnDmdSrc .PP
 [comments]
