@@ -19,28 +19,28 @@
 # Build settings that are NOT module paths should appear in a
 # CONFIG_SITE file.
 
+EPICS_RELEASE=R3.14.12.7
+PROD_SUPP=/gem_sw/prod/$(EPICS_RELEASE)/support
+WORK_SUPP=/gem_sw/work/$(EPICS_RELEASE)/support
 TEMPLATE_TOP=$(EPICS_BASE)/templates/makeBaseApp/top
 
-WORKSUP = /gem_sw/work/R3.14.12.4/support
-PRODSUP = /gem_sw/prod/R3.14.12.4/support
-
-ASYN=$(PRODSUP)/asyn/4-29-1-1
-IOCSTATS=$(PRODSUP)/iocStats/3-1-14-2
-SNCSEQ=$(PRODSUP)/seq/2-2-3-1
-GEMREC=$(PRODSUP)/geminiRec/4-1-5
-BANCOM=$(PRODSUP)/bancomm/1-6-4
-PVLOAD=$(PRODSUP)/pvload/1-1-1
-IPAC=$(PRODSUP)/ipac/2-14-2
-XYCOM=$(PRODSUP)/xycom/2-1-3
-STD=$(PRODSUP)/std/3-4-1
-TIMELIB=$(PRODSUP)/timelib/1-9-5
-SLALIB=$(PRODSUP)/slalib/1-9-5
-DEVSYMB=$(PRODSUP)/symb/1-0
-GEMUTILS=$(PRODSUP)/gemUtil/1-3
+ASYN=$(PROD_SUPP)/asyn/4-29-1-3
+IOCSTATS=$(PROD_SUPP)/iocStats/3-1-14-4
+SNCSEQ=$(PROD_SUPP)/seq/2-2-3-2
+GEMREC=$(PROD_SUPP)/geminiRec/4-1-6
+BANCOM=$(PROD_SUPP)/bancomm/1-6-5
+PVLOAD=$(PROD_SUPP)/pvload/1-1-3
+IPAC=$(PROD_SUPP)/ipac/2-14-3
+XYCOM=$(PROD_SUPP)/xycom/2-1-5
+STD=$(PROD_SUPP)/std/3-4-2
+TIMELIB=$(PROD_SUPP)/timelib/1-9-7
+SLALIB=$(PROD_SUPP)/slalib/1-9-6
+DEVSYMB=$(PROD_SUPP)/symb/1-1-2
+GEMUTILS=$(PROD_SUPP)/gemUtil/1-5
 
 
 # EPICS_BASE usually appears last so other apps can override stuff:
-EPICS_BASE=/gem_sw/epics/R3.14.12.4/base
+EPICS_BASE = /gem_sw/epics/$(EPICS_RELEASE)/base
 
 # Set RULES here if you want to take build rules from somewhere
 # other than EPICS_BASE:

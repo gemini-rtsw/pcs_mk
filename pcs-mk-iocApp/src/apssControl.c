@@ -164,7 +164,7 @@ long apssBagCtrl(struct subRecord *psub, long (*process)()) {
     }
 
     if (apssDebug) errlogPrintf("timeNow=%d lastTime=%d deltaT=%g\n", (int)timeNow, (int)lastTime, deltaT);
-    
+
     switch ((int) psub->g) {
 	case APSS_DEFLATE:
 	    newDemand = psub->lolo;

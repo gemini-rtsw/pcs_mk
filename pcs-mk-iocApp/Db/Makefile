@@ -23,7 +23,7 @@ $(COMMON_DIR)/%.db: %.db
 	cp $< $@
 	
 install: 
-	@if [ ! -f $(TOP)/db/m1.db ] ; then ../../../bin/linux-x86_64/addr_conv ../../../db/M1.db ; fi
+	@if [ ! -f $(TOP)/db/m1.db ] ; then ../../../bin/linux-x86_64/addrConvert ../../../db/M1.db ; fi
 	
 
 .PHONY: install

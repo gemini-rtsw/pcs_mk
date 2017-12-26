@@ -1,9 +1,11 @@
 $(LINUX_ONLY)#!${INSTALL}/bin/${ARCH}/pcs-mk-ioc
 
 cd ${INSTALL}
-epicsEnvSet("EPICS_TIMEZONE", "HST::600:0:0")
-zoneset("HST10HST10")
+#epicsEnvSet("EPICS_TIMEZONE", "HST::600:0:0")
+#zoneset("HST10HST10")
 #zoneset("EST5EDT")
+epicsEnvSet "EPICS_IOC_LOG_INET", "10.2.71.11")
+epicsEnvSet("EPICS_IOC_LOG_PORT","6501")
 epicsEnvSet("IOCSH_PS1","pcs-mk-ioc> ")
 
 ## Register all support components
