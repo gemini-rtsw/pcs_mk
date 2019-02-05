@@ -131,7 +131,8 @@ program pssRaiseLower
 #define ALARM_FLAG 		2		/* Indicates sector overload */
 #define ON 			1		/* for pss control loop */
 #define ENABLE			1		/* for motor enable */
-#define FINE_TIMEOUT 150 /* longest time required for fine mc to center */
+/*#define FINE_TIMEOUT 150 /* longest time required for fine mc to center */
+#define FINE_TIMEOUT 300 /* REL-3614 temporary increase  */
 
 
 /* Raise/Lower 'command' and status interface */
