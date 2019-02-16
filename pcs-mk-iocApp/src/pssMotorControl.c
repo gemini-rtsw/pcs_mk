@@ -637,6 +637,8 @@ long pssMotsReadyIni(struct subRecord *psub)
  *	(>) psub->d    (double)        status value for 'done'pssRaiseLo
  *	(>) psub->e    (double)        status value for 'can't reach position' 
  *	(>) psub->f    (double)        status value for 'engineering stop' 
+ *	(>) psub->g    (double)        status value for 'encoder error' 
+ *	(>) psub->h    (double)        status value for 'demand > +limit' 
  *	(<) psub->val  (double)        ready(0)/not ready (1) indication
  *
  * Function value:
@@ -657,6 +659,7 @@ long pssMotorsReady(struct subRecord *psub)
    long cantPosition;
    long engStop;
    long encoderError;
+   long limitError;
    
    /* read values */
    m1 = psub->a;
@@ -666,9 +669,11 @@ long pssMotorsReady(struct subRecord *psub)
    cantPosition = psub->e;
    engStop = psub->f;
    encoderError = psub->g;
+   limitError = psub->h;
+
    if (m2 == encoderError) printf("\npssMotorsReady: m2 encoderError");
-   if((m1 == stopped || m1 == done || m1 == cantPosition || m1 == engStop || m1 == encoderError) &&
-      (m2 == stopped || m2 == done || m2 == cantPosition || m2 == engStop || m2 == encoderError))
+   if((m1 == stopped || m1 == done || m1 == cantPosition || m1 == engStop || m1 == encoderError || m1 == limitError) &&
+      (m2 == stopped || m2 == done || m2 == cantPosition || m2 == engStop || m2 == encoderError || m2 == limitError))
       psub->val = 0;	/* ready */
    else
       psub->val = 1;	/* not ready */
