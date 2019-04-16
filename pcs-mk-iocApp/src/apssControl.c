@@ -69,7 +69,7 @@
 /* Debug variable */
 
 int apssDebug = 0;
-
+double ns2sec = 0.0000000010;
 
 /********************************************************************
  *+
@@ -116,7 +116,7 @@ long apssBagCtrl(struct subRecord *psub, long (*process)()) {
     static double lastDemand, lastError;
     static double lastTime;
     static int currentlyServoing;
-    double timeNow;
+    double timeNow, nanoSec;
     short servoScheme;
     double newError=0, Kp=0, Ki=0, newDemand=0, deltaT=0, deltaE, deltaD;
     epicsTimeStamp startTime;           /* system time at start of task     */
@@ -156,15 +156,19 @@ long apssBagCtrl(struct subRecord *psub, long (*process)()) {
      * available in the epicsTimeStamp structure.
      * */
     epicsTimeGetCurrent(&startTime); 
-    timeNow = startTime.secPastEpoch;
+    nanoSec = (double)startTime.nsec * ns2sec;
+    if (apssDebug) errlogPrintf("startTime.secPastEpoch=%d startTime.nsec=%d nanoSec=%g\n", (int)startTime.secPastEpoch, 
+    											      (int)startTime.nsec, 
+											      nanoSec);
+    timeNow = startTime.secPastEpoch + nanoSec;
     if (timeNow > lastTime) {
     	deltaT = timeNow - lastTime;
     } else {
     	deltaT = 1; /*Only works for Fs=1 Hz*/ 
     }
 
-    if (apssDebug) errlogPrintf("timeNow=%d lastTime=%d deltaT=%g\n", (int)timeNow, (int)lastTime, deltaT);
-
+    if (apssDebug) errlogPrintf("timeNow=%d lastTime=%d deltaT=%g nanoSec=%g\n", (int)timeNow, (int)lastTime, deltaT, nanoSec);
+    
     switch ((int) psub->g) {
 	case APSS_DEFLATE:
 	    newDemand = psub->lolo;

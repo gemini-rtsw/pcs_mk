@@ -1061,7 +1061,7 @@ ss cmdPark {
          centerStartProc = CENTER_START_CENTER;
          pvPut(centerStartProc);
 
-         %%epicsThreadSleep(1.0);    /* I hate code like this, but it's the Gemini way! */
+         %%epicsThreadSleep(10.0);    /* I hate code like this, but it's the Gemini way! */
 
       } state centerFine
 

@@ -1,0 +1,170 @@
+
+3-7 AWE
+   REL-3655  PCS: align with GS version on minor differences
+
+3-6 AWE
+   REL-3623  PCS: Permit control of a MCB when motion status 7 "demand > +limit" is reported
+
+3-5 AWE
+   REL-3614  Increase PCS FINE_TIMEOUT from 150.0 to 300.0
+
+
+Some versions without release notes in the ADE from the RTUPG process:
+3-1, 3-1-1, 3-1-BR314, 3-2-BR314, 3-3-BR314, 3-4
+
+***************  Below are old release notes for the PCS under vxWorks *****************************************************************
+
+V2-7 tcc
+   Increase cylinder movement timeout from 100 to 120, add pcsPidParameters.py script to save current PID values to pnuPidParameters.data by reading epics variables. Runs on telops workstations, with output going to stdout.
+
+V2-6 tcc
+   Add centering fine cylinders in the park and unpark paths in cmdPark.st
+
+V2-5 awe
+   switch the APSS to SERVO mode when starting FINE_POSITIONING, just in case the unpark command was given while already unparked (REL-770, FR-30771)
+
+V2-4 awe
+   This work was completed in Jan 2007.
+   Fixed the Pss move timeout calculation.
+   Adjusted some GN parameters: Increase the Air Bag pressurization timeout, Adjust the pss max motor speed.
+   Files changed:
+	src/data/MK/parkParameters.data
+	src/data/MK/pssOutputParams.data
+	src/pcs/pssRaiseLower.st
+
+V2-3 awe
+   Added the ability to reboot the node boxes one sector at a time instead of individually.
+   Rebooting by sector will only work if the AOS is off.
+V2-2 awe
+   Calculate and display Pneumatic Error for ANB.
+   Display mode for all Boxes.
+
+V2-1-6 awe
+   New UNPARK method/sequence: Initially use APSS to raise mirror until PSS catches up.
+   Safety check on number of actuators moving.
+
+V2-1-5 awe
+   Changes made to support MCB firmware version 1.16.  
+   Automatically reset bogus encoder faults caused by new firmware.
+
+V2-1-4
+   update the pcsInstall script to be more generic
+   new mMSmooth.mat loaded by default at both GN and GS
+
+V2-1-1
+   comprehensive logs
+   disable axial pnu readback on demand
+   removed fault on AO that would eventually set the park alarm
+   patch to master cylinders not retracting fully when PARKing
+
+V2-0
+   port to R3.13.4 / GEM7
+   fix park/unpark 
+   further mods of safety catch for loadcell overload (now pnu and hyd)
+   updated CP params
+   added calibration scripts
+
+V1-8b1/b2
+
+	* added a color rule alarm_txtbg to make the hydlc overload more obvious
+	on the display
+	
+	* added capfast logic to switch off the PSS when APSS overtravel
+	* added capfast logic to switch off the PSS when HydLC overload detected
+	* added the gemLogMsg facility to provide logging facility through
+	  the EPICS ioclog
+	* added logging in the different sequences
+
+V1-7-1
+	updated CP value for pssParameters.data
+	retracted volume for MC's is now pvloaded:
+		added pss:raiseLowerRetVol definition for MK and CP
+		updated pssRaiseLower.stpp
+		added new record in pssRaiseLower.sch
+
+V1-7 26 September 2000 - MBEC
+	brought back version=$(version) in pvload
+	
+V1-6-9 26 September 2000 - MBEC
+	changed $(install) to $(iocpath) in vx script
+	
+V1-6-8 26 September 2000 - MBEC
+	added data/MK/pnuPidParameters.bak (backup)
+	modified data/MK/pnuPidParameters.data
+	
+	Now use the new sequences and database for autofill. Keep the old dm
+	screens so that user cannot play with this yet.
+	We're now in tune with MK runtime version.
+	
+V1-6-7 25 September 2000 - MBEC
+	commented out the taskCreateHookAdd for floating point execption
+	pick up the TCS Time System stuff from the standard location though
+	
+V1-6-6 25 September 2000 - MBEC
+	the NEW files were still present, removed them now
+	renamed RELEASE-NOTES to RELEASE.NOTES (needed by instRelease)
+	removed src/pcs/pssParameters.data.realCell
+	removed src/pcs/pssParams.load.OLD
+	
+V1-6-5 25 September 2000 - MBEC
+	renamed the new files so that they do not get compiled bu default
+	when running gmake.
+	
+V1-6-4 25 September 2000 - MBEC
+	This release is the current runing
+	
+	modified capfast/apss.sch			-> removed hardcoded reference to m1: rather than $(top)
+	added readme.mdcb					-> added, shopping list
+	modified startup/startup.vws		-> removed $version from pvload arg
+	
+	added src/data/MK/statScanDisa.data
+	added src/data/MK/statScanEna.data
+	added src/data/MK/tmsParameters.data  (this one's a copy of MK !!!)
+	removed these 3 files from the original src/pcs location 
+
+	added dl/NEW-m1_Interfaces.adl	-> these are the new dm screen
+	added dl/NEW-pssHydFill.adl		-> one to support autofill, the other to
+									-> lift interlock. I bring them into CVS
+									but do not use them for this release yet
+	added src/pcs/NEW-m1defines.h					
+	added src/pcs/NEW-pssOilFill.stpp
+	added src/pcs/NEW-pssRaiseLower.stpp
+	
+	modified #define RETRACTED_VOL 	20  in pssRaiseLower.stpp
+	(there is an issue here as this should be a site configuration value
+	rather than hardcoded)
+	
+V1-6-3 31 August 2000 - MBEC
+	pcsInstall -> site/arch automated selection
+	src/pcs/Makefile.Vx			|
+	src/Makefile.subdir			|
+	src/data/*					|-> site specific deployment of DATA
+	src/pcs/pssOilFill.stpp		 -> removed (was empty but would raise an error)
+	src/pcs/pcsFpscr.c			|-> now called fpscr.c (cf. startup/startup.vws)
+	
+V1-6-2	30 August 2000 - MBEC
+
+	** freeze the current CVS repository ***
+
+	RELEASE-NOTES				-> new logfile (RELEASE.NOTES lost in Attic ?)
+	capfast/cmdFigure.sch		-> PREC on figure CAD set to 10
+	src/pcs/cmdPark.stpp		-> PARK alway switches AOS off now
+	src/pcs/m1commands.c		-> extra debug statement
+	src/pcs/pssOilFill.stpp		-> added, empty for now
+	src/pcs/pssRaiseLower.stpp	-> switches PSS off when lowered
+
+V1-6-1  16 December 1999 Disable FP exeption for PPC. MC calibration adjusted
+V1-6	13 December 1999 Auto recovery from interlocks. PPC changes included. 
+V1-5-6	2 December 1999  Another version - CVS Probs
+V1-5-5	2 December 1999  More pcsInstall probs. vxw startup script changed
+						 to get slalib and /timelib from /gemini area
+V1-5-4	1 December 1999  Another version - CVS Probs
+V1-5-3	1 December 1999  Another version - CVS Probs
+V1-5-2	1 December 1999  Corected error in pcsInstall scrip
+V1-5-1	1 December 1999  Corected error in pcsInstall scrip
+V1-5	1 December 1999. pcsInstall script modified to work with 'instRelease'
+						 This file added to repository - JFM
+V1-4	30 November 1999. Collection of small changes. - JFM
+V1-3	PARK command added
+V1-2	Dedication first light version
+V1-1	First, First light version - JFM
