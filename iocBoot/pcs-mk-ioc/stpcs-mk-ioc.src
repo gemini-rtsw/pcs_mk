@@ -8,15 +8,17 @@ epicsEnvSet "EPICS_IOC_LOG_INET", "10.2.71.11")
 epicsEnvSet("EPICS_IOC_LOG_PORT","6501")
 epicsEnvSet("IOCSH_PS1","pcs-mk-ioc> ")
 
+nfsMount("$(CFGSERVER)","$(CFGREMOTE)","$(CFGLOCAL)")
+
 ## Register all support components
 dbLoadDatabase("dbd/pcs-mk-ioc.dbd")
 pcs_mk_ioc_registerRecordDeviceDriver(pdbbase)
 
 ## Load record instances
 
-dbLoadRecords("db/iocAdminRTEMS.db"," IOC=m1:iocStats,TODFORMAT=%m/%d/%Y %H:%M:%S")
-dbLoadRecords("db/m1.db","top=m1:,pcs=m1:")
-dbLoadRecords("db/sadtop.db","top=m1:,pcs=m1:")
+dbLoadRecords("db/iocAdminRTEMS.db"," IOC=$(PCSTOP):iocStats,TODFORMAT=%m/%d/%Y %H:%M:%S")
+dbLoadRecords("db/m1.db","top=$(PCSTOP):,pcs=$(PCSTOP):")
+dbLoadRecords("db/sadtop.db","top=$(PCSTOP):,pcs=$(PCSTOP):")
 
 # Configure BANCOMM card
 # - set the bc635 Time Provider priority to something other than the default
@@ -24,7 +26,8 @@ dbLoadRecords("db/sadtop.db","top=m1:,pcs=m1:")
 # Must be called before BCconfigure
 bc635TimeSetTpPrio (-1)
 # - Master ? Simulate ? intPerSecond, intPerTick, timeOffset (microsec)
-BCconfigure (0, 0, 60, 1, 0)
+#BCconfigure (0, 0, 60, 1, 0)
+BCconfigure (0, 1, 60, 1, 0)
 
 ipacAddVIPC610_01 "0x6000"
 ipacAddVIPC610_01 "0x6400"
@@ -64,32 +67,31 @@ pssLoadSensorMatricies "./data/mStP.mat","./data/mSensorLUT.mat"
 
 readMatricies();
 
-pvload, "./data/PCSinit.data","top=m1:,version=."
-pvload, "./data/pssParameters.data","top=m1:,version=."
-pvload, "./data/pssOffsets.data","top=m1:,version=."
-pvload, "./data/pssOutputParams.data","top=m1:,version=."
-pvload, "./data/pssMotValves.data","top=m1:,version=."
-pvload, "./data/pssPressureSensors.data","top=m1:,version=."
-pvload, "./data/css.data","top=m1:,version=."
-pvload, "./data/apssParameters.data","top=m1:,version=."
-pvload, "./data/tmsParameters.data","top=m1:,version=."
-pvload, "./data/aosParameters.data","top=m1:,version=."
-pvload, "./data/iosBoxInit.data","top=m1:,version=."
-pvload, "./data/execIlkInit.data","top=m1:,version=."
-pvload, "./data/pssCmdInit.data","top=m1:,version=."
-pvload, "./data/parkParameters.data","top=m1:,version=."
-pvload, "./data/lateralOffsets.data","top=m1:,version=."
-pvload, "./data/pnuPidLoopsOff.data","top=m1:,version=."
-pvload, "./data/pnuPidParameters.data","top=m1:,version=."
-pvload, "./data/pssHydLoadCellSim.data","top=m1:,version=."
+pvload, "$(CFGFILE)/PCSinit.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/pssParameters.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/pssOffsets.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/pssOutputParams.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/pssMotValves.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/pssPressureSensors.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/css.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/apssParameters.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/tmsParameters.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/aosParameters.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/iosBoxInit.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/execIlkInit.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/pssCmdInit.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/parkParameters.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/lateralOffsets.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/pnuPidLoopsOff.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/pnuPidParameters.data","top=$(PCSTOP):,version=."
+pvload, "$(CFGFILE)/pssHydLoadCellSim.data","top=$(PCSTOP):,version=."
 
-
-pvload, "./data/pssMotValvesDef.data","top=m1:,version=."
+pvload, "$(CFGFILE)/pssMotValvesDef.data","top=$(PCSTOP):,version=."
 
 ### Start any sequence programs
-seq &timeSeq "sys=m1:"
-seq &cmdReadLut "top=m1:"
-seq &cmdInit "top=m1:"
+seq &timeSeq "sys=$(PCSTOP):"
+seq &cmdReadLut "top=$(PCSTOP):"
+seq &cmdInit "top=$(PCSTOP):"
 
 #NOTE: Rojas,Rippa
 #May 24th, 2017
@@ -101,9 +103,9 @@ seq &cmdInit "top=m1:"
 # Legacy aoControl 	priority = 200, new OSI priority = 97
 #
 #
-seq &cmdPark "top=m1:, priority=98"
-seq &pssRaiseLower "top=m1:, priority=97"
-seq &aoControl "top=m1:, priority=97"
-seq &apssControl "top=m1:"
+seq &cmdPark "top=$(PCSTOP):, priority=98"
+seq &pssRaiseLower "top=$(PCSTOP):, priority=97"
+seq &aoControl "top=$(PCSTOP):, priority=97"
+seq &apssControl "top=$(PCSTOP):"
 
-dbpf m1:pss:raiseLower Lower
+dbpf $(PCSTOP):pss:raiseLower Lower

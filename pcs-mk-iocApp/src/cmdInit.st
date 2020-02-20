@@ -62,6 +62,7 @@ program cmdInit
 %%#include <menuCarstates.h>
 %%#include "matrixLib.h"
 %%#include "luts.h"
+%%#include "m1defines.h"
 
 
 /* pvload isn't available in any header file.  See pvload.y */
@@ -83,6 +84,9 @@ assign mess to "{top}initC.IMSS";
 
 string top;
 int status;
+string pssCmdInit;
+string apssCmdInit;
+string aosCmdInit;
 
 /* State Sets */
 
@@ -111,9 +115,15 @@ ss init {
     	when () {
     	    /* This will probably want extending, but we're not sure what INIT
     	       is supposed to do in detail.  May add more pvloads, & LUTs. */
-	    status = pvload("data/pssCmdInit.data", top, 2, 1) ||
-	    	     pvload("data/apssCmdInit.data", top, 2, 1) ||
-	    	     pvload("data/aosCmdInit.data", top, 2, 1);
+	    strcpy(pssCmdInit, CONF_FILES_DIR);
+	    strcat(pssCmdInit, "/apssCmdInit.data");
+	    strcpy(apssCmdInit, CONF_FILES_DIR);
+	    strcat(apssCmdInit, "/pssCmdInit.data");
+	    strcpy(aosCmdInit, CONF_FILES_DIR);
+	    strcat(aosCmdInit, "/aosCmdInit.data");
+	    status = pvload(pssCmdInit, top, 2, 1) ||
+	    	     pvload(apssCmdInit, top, 2, 1) ||
+	    	     pvload(aosCmdInit, top, 2, 1);
 	    if (status) {
 		%%car = menuCarstatesERROR;
 		strcpy(mess, "INIT Failed");

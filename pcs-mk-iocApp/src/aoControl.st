@@ -65,7 +65,7 @@ program aoControl
 %%#include <epicsThread.h>
 %%#include "matrixLib.h"
 %%#include "luts.h"
-#include "m1defines.h"
+%%#include "m1defines.h"
 %%#include "gemLogMsg.h"
 
 
@@ -114,7 +114,7 @@ monitor preloadError;
 /* Program variables */
 string top;
 int status;
-
+string pcsConfFile;
 
 /* State Sets */
 
@@ -159,7 +159,9 @@ ss aoCtrl {
 	   strcpy(mess, "Turning actuators on");
    	   pvPut(mess);
 	   gemLogMsg(GEMLOG_INFO,"AOS - Turning actuators on\n");
-    	   status = pvload("data/pnuPidLoopsOn.data", top, 2, 1);
+	   strcpy(pcsConfFile, CONF_FILES_DIR);
+	   strcat(pcsConfFile, "/pnuPidLoopsOn.data");
+    	   status = pvload(pcsConfFile, top, 2, 1);
     	   if (status) {
 	       strcpy(mess, "Error: reading parameter file");
    	       gemLogMsg(GEMLOG_ERR,"AOS - Error: reading parameter file\n");
@@ -175,7 +177,9 @@ ss aoCtrl {
 	   	 strcpy(mess, "Reading input offset File");
 		 pvPut(mess);
          gemLogMsg(GEMLOG_INFO,"AOS - Reading input offset File\n");
-   	   	    	 status = pvload("data/pnuInputOffsets.data", top, 2, 1);
+		 strcpy(pcsConfFile, CONF_FILES_DIR);
+		 strcat(pcsConfFile, "/pnuInputOffsets.data");
+		 status = pvload(pcsConfFile, top, 2, 1);
        	   	 if (status) {
        	   	    /* something went wrong so bale out */
 	    	    strcpy(mess, "Error: reading input offset file");
@@ -188,8 +192,10 @@ ss aoCtrl {
    	   	       strcpy(mess, "Reading output offset File");
    	   	       pvPut(mess);
 			   gemLogMsg(GEMLOG_INFO,"AOS - Reading output offset File\n");
-            	       status = pvload("data/pnuOutputOffsets.data", 
-            			       top, 2, 1);
+		       strcpy(pcsConfFile, CONF_FILES_DIR);
+		       strcat(pcsConfFile, "/pnuOutputOffsets.data");
+		       status = pvload(pcsConfFile, top, 2, 1);
+
        	   	       if (status) {
 	    		  strcpy(mess, "Error: reading output offset file");
 				  gemLogMsg(GEMLOG_ERR,"AOS - Error: reading output offset file\n");
@@ -248,7 +254,10 @@ ss aoCtrl {
     	when () {
            /* lets turn this naughty little sub-system off */
            /* First of all take out the LC offsets */
-    	   status = pvload("data/pnuLcOffsetsNull.data", top, 2, 1);
+	   strcpy(pcsConfFile, CONF_FILES_DIR);
+	   strcat(pcsConfFile, "/pnuLcOffsetsNull.data");
+	   status = pvload(pcsConfFile, top, 2, 1);
+
     	   if (status) {
 	       strcpy(mess, "Error: Can't read null offset file");
    	       gemLogMsg(GEMLOG_ERR,"AOS - Error: Can't read null offset file\n");
@@ -258,7 +267,9 @@ ss aoCtrl {
               aosLoop = AOS_OFF;	    /* turn aos control loop off */
     	      pvPut(aosLoop);
     	      /* Load the pvload file that turns the valves OFF */
-    	      status = pvload("data/pnuPidLoopsOff.data", top, 2, 1);
+	      strcpy(pcsConfFile, CONF_FILES_DIR);
+	      strcat(pcsConfFile, "/pnuPidLoopsOff.data");
+	      status = pvload(pcsConfFile, top, 2, 1);
    	      if (status) {
 	    	 strcpy(mess, "Error: Can't read null parameter file");
 			 gemLogMsg(GEMLOG_ERR,"AOS - Error: Can't read null parameter file\n");

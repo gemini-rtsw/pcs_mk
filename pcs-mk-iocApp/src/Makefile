@@ -19,7 +19,7 @@ pcs-mk-ioc_DBD += base.dbd
 #pcs-mk-ioc_DBD += xxx.dbd
 pcs-mk-ioc_DBD += iocAdmin.dbd    
 pcs-mk-ioc_DBD += devIocStats.dbd
-pcs-mk-ioc_DBD += bancomm.dbd        
+#pcs-mk-ioc_DBD += bancomm.dbd
 pcs-mk-ioc_DBD += geminiRecords.dbd        
 pcs-mk-ioc_DBD += pvload.dbd   
 pcs-mk-ioc_DBD += xy240.dbd
@@ -87,7 +87,7 @@ pcsSupport_SRCS += pssRaiseLower.st
 # Add all the support libraries used by this IOC
 # pcs-mk-ioc_LIBS += xxx
 pcs-mk-ioc_LIBS += devIocStats        
-pcs-mk-ioc_LIBS += bancomm
+#pcs-mk-ioc_LIBS += bancomm
 pcs-mk-ioc_LIBS += timelib
 pcs-mk-ioc_LIBS += slalib
 pcs-mk-ioc_LIBS += geminiRecords

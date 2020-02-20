@@ -1,9 +1,0 @@
-####################################################################
-#
-# Initialise interlock events to 'clear' because PINI = YES doesn't
-# seem to do anything.
-#
-
-long $(top)cmd:Event1Ilck    = 0;    # Set to CLEAR
-long $(top)cmd:Event2Ilck    = 0;    # Set to CLEAR
-

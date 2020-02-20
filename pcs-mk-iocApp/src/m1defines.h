@@ -267,4 +267,9 @@
 
 #define CENTER_START_CENTER     1
 
+/* retrieve CONF_FILES_DIR from CONFIG_SITE */
+#define STRINGIFY(constant) #constant
+#define MACRO_TO_STRING(macro) STRINGIFY(macro)
+#define CONF_FILES_DIR MACRO_TO_STRING(CNFG_FILES)
+
 #endif

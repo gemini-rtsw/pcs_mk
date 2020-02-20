@@ -1,3 +1,39 @@
+3-8 AWE
+   Implemented Dynamic Config as per https://docs.google.com/document/d/17pA_rr3BylAK6yIe-YNLjD5jzf-c43Fnz9ZtlgAUbE8/edit#heading=h.mu5da7q02tv
+changes:
+M       RELEASE_NOTES
+M       configure/CONFIG_SITE
+M       configure/RELEASE
+M       iocBoot/pcs-mk-ioc/stpcs-mk-ioc.src
+M       pcs-mk-iocApp/config/Makefile
+D       pcs-mk-iocApp/config/PCSinit.data
+D       pcs-mk-iocApp/config/aosCmdInit.data
+D       pcs-mk-iocApp/config/aosParameters.data
+D       pcs-mk-iocApp/config/apssCmdInit.data
+D       pcs-mk-iocApp/config/apssParameters.data
+D       pcs-mk-iocApp/config/css.data
+D       pcs-mk-iocApp/config/execIlkInit.data
+D       pcs-mk-iocApp/config/iosBoxInit.data
+D       pcs-mk-iocApp/config/lateralOffsets.data
+D       pcs-mk-iocApp/config/parkParameters.data
+D       pcs-mk-iocApp/config/pnuInputOffsets.data
+D       pcs-mk-iocApp/config/pnuLcOffsetsNull.data
+D       pcs-mk-iocApp/config/pnuOutputOffsets.data
+D       pcs-mk-iocApp/config/pnuPidLoopsOff.data
+D       pcs-mk-iocApp/config/pnuPidLoopsOn.data
+D       pcs-mk-iocApp/config/pnuPidParameters.data
+D       pcs-mk-iocApp/config/pssCmdInit.data
+D       pcs-mk-iocApp/config/pssHydLoadCellSim.data
+D       pcs-mk-iocApp/config/pssMotValves.data
+D       pcs-mk-iocApp/config/pssMotValvesDef.data
+D       pcs-mk-iocApp/config/pssOffsets.data
+D       pcs-mk-iocApp/config/pssOutputParams.data
+D       pcs-mk-iocApp/config/pssParameters.data
+D       pcs-mk-iocApp/config/pssPressureSensors.data
+D       pcs-mk-iocApp/config/tmsParameters.data
+M       pcs-mk-iocApp/src/aoControl.st
+M       pcs-mk-iocApp/src/cmdInit.st
+M       pcs-mk-iocApp/src/m1defines.h
 
 3-7 AWE
    REL-3655  PCS: align with GS version on minor differences
