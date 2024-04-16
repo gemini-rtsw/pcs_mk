@@ -15,6 +15,7 @@ vpath %.db $(SYS_DB_PATHS)
 DB += M1.db
 DB += sadtop.db
 DB += iocAdminRTEMS.db
+DB += timeProbe.db
 
 include $(TOP)/configure/RULES
 #----------------------------------------

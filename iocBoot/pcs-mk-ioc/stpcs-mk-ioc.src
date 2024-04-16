@@ -19,15 +19,7 @@ pcs_mk_ioc_registerRecordDeviceDriver(pdbbase)
 dbLoadRecords("db/iocAdminRTEMS.db"," IOC=$(PCSTOP):iocStats,TODFORMAT=%m/%d/%Y %H:%M:%S")
 dbLoadRecords("db/m1.db","top=$(PCSTOP):,pcs=$(PCSTOP):")
 dbLoadRecords("db/sadtop.db","top=$(PCSTOP):,pcs=$(PCSTOP):")
-
-# Configure BANCOMM card
-# - set the bc635 Time Provider priority to something other than the default
-# or set it to a negative value to disable the bc635 Time Provider
-# Must be called before BCconfigure
-bc635TimeSetTpPrio (-1)
-# - Master ? Simulate ? intPerSecond, intPerTick, timeOffset (microsec)
-#BCconfigure (0, 0, 60, 1, 0)
-BCconfigure (0, 1, 60, 1, 0)
+dbLoadRecords("db/timeProbe.db","top=$(PCSTOP):")
 
 ipacAddVIPC610_01 "0x6000"
 ipacAddVIPC610_01 "0x6400"

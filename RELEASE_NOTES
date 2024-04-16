@@ -1,3 +1,23 @@
+3-9 TG (mirror GS: V 7-0 tgagg 11-May-2023)
+PCS Definition Command fixed (REL-4322)
+Added the set of global variables that was missing from
+the times when we ported from VxWorks to RTEMS.
+This command is used after M1 re-installation.
+
+M       pcs-cp-iocApp/src/m1commands.c
+M       pcs-cp-iocApp/src/pcs.syms.cpp
+M       pcs-cp-iocApp/src/pssControl.c
+M       pcs-cp-iocApp/src/pcs.dbd
+M       pcs-cp-iocApp/Db/pssCorrectPosn.sch
+
+Bancomm initialization removed and timeProbe support added
+M	iocBoot/pcs-mk-ioc/stpcs-mk-ioc.src
+M	pcs-mk-iocApp/Db/Makefile
+
+Notes
+Matricies config file change that was done at CP wit this change
+was not done at MK.
+
 3-8 AWE
    Implemented Dynamic Config as per https://docs.google.com/document/d/17pA_rr3BylAK6yIe-YNLjD5jzf-c43Fnz9ZtlgAUbE8/edit#heading=h.mu5da7q02tv
 changes:

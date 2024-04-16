@@ -1603,6 +1603,12 @@ epicsRegisterFunction(pssSumDemand);
 epicsRegisterFunction(pssSumDemandInit);
 epicsRegisterFunction(pssPosnErrInit);
 epicsRegisterFunction(pssPosnError);
+epicsExportAddress(double, pssPosnTx);
+epicsExportAddress(double, pssPosnTy);
+epicsExportAddress(double, pssPosnTz);
+epicsExportAddress(double, pssPosnRx);
+epicsExportAddress(double, pssPosnRy);
+epicsExportAddress(double, pssPosnRz);
 
 static const iocshFuncDef pssBootFuncDef =
          {"pssBoot", 0, NULL};

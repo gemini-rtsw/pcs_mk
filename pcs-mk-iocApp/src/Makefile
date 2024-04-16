@@ -19,7 +19,6 @@ pcs-mk-ioc_DBD += base.dbd
 #pcs-mk-ioc_DBD += xxx.dbd
 pcs-mk-ioc_DBD += iocAdmin.dbd    
 pcs-mk-ioc_DBD += devIocStats.dbd
-#pcs-mk-ioc_DBD += bancomm.dbd
 pcs-mk-ioc_DBD += geminiRecords.dbd        
 pcs-mk-ioc_DBD += pvload.dbd   
 pcs-mk-ioc_DBD += xy240.dbd
@@ -27,11 +26,12 @@ pcs-mk-ioc_DBD += devTip810.dbd
 pcs-mk-ioc_DBD += drvIpac.dbd
 pcs-mk-ioc_DBD += epidRecord.dbd
 pcs-mk-ioc_DBD += stdSupport.dbd
-pcs-mk-ioc_DBD += timelib.dbd
-pcs-mk-ioc_DBD += slalib.dbd
 pcs-mk-ioc_DBD += symb.dbd
 pcs-mk-ioc_DBD += listAlarmRecords.dbd
 pcs-mk-ioc_DBD += menuScan.dbd 
+pcs-mk-ioc_DBD += timelib.dbd
+pcs-mk-ioc_DBD += slalib.dbd
+pcs-mk-ioc_DBD += timeProbe.dbd
 pcs-mk-ioc_DBD += pcs.dbd 
 
 # Add all the support libraries used by this IOC
@@ -87,9 +87,6 @@ pcsSupport_SRCS += pssRaiseLower.st
 # Add all the support libraries used by this IOC
 # pcs-mk-ioc_LIBS += xxx
 pcs-mk-ioc_LIBS += devIocStats        
-#pcs-mk-ioc_LIBS += bancomm
-pcs-mk-ioc_LIBS += timelib
-pcs-mk-ioc_LIBS += slalib
 pcs-mk-ioc_LIBS += geminiRecords
 pcs-mk-ioc_LIBS += pvload             
 pcs-mk-ioc_LIBS += xy240             
@@ -99,6 +96,9 @@ pcs-mk-ioc_LIBS += Tip810
 pcs-mk-ioc_LIBS += Ipac
 pcs-mk-ioc_LIBS += Symb
 pcs-mk-ioc_LIBS += listAlarmRecords
+pcs-mk-ioc_LIBS += timelib
+pcs-mk-ioc_LIBS += slalib
+pcs-mk-ioc_LIBS += timeProbe
 
 pcs-mk-ioc_LIBS += pcsSupport seq pv              
 

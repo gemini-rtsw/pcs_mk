@@ -1472,34 +1472,26 @@ long definitionCAD(struct cadRecord *pcad)
 	position[5] = pssPosnTz;
 
         definitionMin[0] = xRotMin;
-        printf("\n **** definitionMin[0]= %f   xRotMin = %f \n",definitionMin[0], xRotMin);
         definitionMin[1] = yRotMin;
-        printf("\n **** definitionMin[1]= %f   yRotMin = %f \n",definitionMin[1], yRotMin);
         definitionMin[2] = zRotMin;
-        printf("\n **** definitionMin[2]= %f   zRotMin = %f \n",definitionMin[2], zRotMin);
         definitionMin[3] = xDspMin;
-        printf("\n **** definitionMin[3]= %f   xDspMin = %f \n",definitionMin[3], xDspMin);
         definitionMin[4] = yDspMin;
-        printf("\n **** definitionMin[4]= %f   yDspMin = %f \n",definitionMin[4], yDspMin);
         definitionMin[5] = zDspMin;
-        printf("\n **** definitionMin[5]= %f   zDspMin = %f \n",definitionMin[5], zDspMin);
 
         definitionMax[0] = xRotMax;
-        printf("\n **** definitionMax[0]= %f   xRotMax = %f \n",definitionMax[0], xRotMax);
         definitionMax[1] = yRotMax;
-        printf("\n **** definitionMax[1]= %f   yRotMax = %f \n",definitionMax[1], yRotMax);
         definitionMax[2] = zRotMax;
-        printf("\n **** definitionMax[2]= %f   zRotMax = %f \n",definitionMax[2], zRotMax);
         definitionMax[3] = xDspMax;
-        printf("\n **** definitionMax[3]= %f   xDspMax = %f \n",definitionMax[3], xDspMax);
         definitionMax[4] = yDspMax;
-        printf("\n **** definitionMax[4]= %f   yDspMax = %f \n",definitionMax[4], yDspMax);
         definitionMax[5] = zDspMax;
-        printf("\n **** definitionMax[5]= %f   zDspMax = %f \n",definitionMax[5], zDspMax);
 
 	cptr = pcad->b;
 	vptr = &pcad->valb;	
-
+        
+        if(commandsDebug){
+          printf("Defn cmd values will be printed out in the following order:\n"); 
+          printf("  0 - xRot; 1 - yRot; 2 - zRot; 3 - xDsp, 4 - yDsp; 5 - zDsp\n");
+        }
         for (i = 0; i < DEF_PARAMS; i++, vptr++, cptr += MAX_STRING_SIZE) {
 	    if (check_numeric(cptr)) {
 		strncpy(pcad->mess, "Argument not numeric", MAX_STRING_SIZE);
@@ -1507,12 +1499,16 @@ long definitionCAD(struct cadRecord *pcad)
 		break;
 	    }
 	    local = strtod(cptr, NULL);
+            if(commandsDebug){
+	      printf("    Demand %d = rel(%f) + abs(%f) = %f, allowed: (max = %f, min = %f)\n",
+                           i, local, position[i], local + position[i], definitionMax[i],
+                           definitionMin[i]);
+            }
 	    if ((local + position[i]) < definitionMin[i] || 
 	        (local + position[i]) > definitionMax[i]) {
 		strncpy(pcad->mess, "Demand exceeds available range", MAX_STRING_SIZE);
-		if(commandsDebug)
-		    printf("\nDefn cmd: Demand %d = %f, allowed - max = %f, min = %f\n",
-		           i, local + position[i], definitionMax[i],
+		printf("\nERROR - Defn cmd: Demand %d = rel(%f) + abs(%f) = %f, allowed - max = %f, min = %f\n",
+		           i, local, position[i], local + position[i], definitionMax[i],
 		           definitionMin[i]);  
 		ret = CAD_REJECT;
 		break;
@@ -1951,3 +1947,4 @@ epicsRegisterFunction(testCAD);
 epicsRegisterFunction(elev_sourceCAD);
 epicsRegisterFunction(debugCAD);
 epicsRegisterFunction(definitionCADini);
+epicsExportAddress(int, commandsDebug);

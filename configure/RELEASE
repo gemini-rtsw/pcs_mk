@@ -14,33 +14,34 @@
 #  RELEASE.Common.$(T_A)
 #  RELEASE.$(EPICS_HOST_ARCH).$(T_A)
 #
-# This file should ONLY define paths to other support modules,
+# This file should  ONLY define paths to other support modules,
 # or include statements that pull in similar RELEASE files.
 # Build settings that are NOT module paths should appear in a
 # CONFIG_SITE file.
 
 EPICS_RELEASE=R3.14.12.8
-PROD_SUPP=/gem_sw/prod/$(EPICS_RELEASE)/support
-WORK_SUPP=/gem_sw/work/$(EPICS_RELEASE)/support
+
 TEMPLATE_TOP=$(EPICS_BASE)/templates/makeBaseApp/top
 
-ASYN=$(PROD_SUPP)/asyn/4-34-1
-IOCSTATS=$(PROD_SUPP)/iocStats/3-1-16-5
-SNCSEQ=$(PROD_SUPP)/seq/2-2-5-3
-GEMREC=$(PROD_SUPP)/geminiRec/4-1-11
-BANCOMM=$(PROD_SUPP)/bancomm/1-6-10
-PVLOAD=$(PROD_SUPP)/pvload/1-1-4
-IPAC=$(PROD_SUPP)/ipac/2-14-4
-XYCOM=$(PROD_SUPP)/xycom/2-1-8
-STD=$(PROD_SUPP)/std/3-4-3
-TIMELIB=$(PROD_SUPP)/timelib/2-1-1
-SLALIB=$(PROD_SUPP)/slalib/1-9-10
-DEVSYMB=$(PROD_SUPP)/symb/1-1-4
-GEMUTILS=$(PROD_SUPP)/gemUtil/1-13
+PRODSUP=/gem_sw/prod/$(EPICS_RELEASE)/support
+WORKSUP=/gem_sw/work/$(EPICS_RELEASE)/support
 
+ASYN=$(PRODSUP)/asyn/4-34-1
+IOCSTATS=$(PRODSUP)/iocStats/3-1-16-5
+SNCSEQ=$(PRODSUP)/seq/2-2-5-3
+GEMREC=$(PRODSUP)/geminiRec/4-1-11
+PVLOAD=$(PRODSUP)/pvload/1-1-4
+IPAC=$(PRODSUP)/ipac/2-14-3
+XYCOM=$(PRODSUP)/xycom/2-1-12
+STD=$(PRODSUP)/std/3-4-3
+DEVSYMB=$(PRODSUP)/symb/1-1-4
+GEMUTILS=$(PRODSUP)/gemUtil/1-14
+SLALIB=$(PRODSUP)/slalib/1-9-10
+TIMELIB=$(PRODSUP)/timelib/2-1-6
+TIMEPROBE=$(PRODSUP)/timeProbe/1-2-2
 
 # EPICS_BASE usually appears last so other apps can override stuff:
-EPICS_BASE = /gem_sw/epics/$(EPICS_RELEASE)/base
+EPICS_BASE=/gem_sw/epics/$(EPICS_RELEASE)/base
 
 # Set RULES here if you want to take build rules from somewhere
 # other than EPICS_BASE:
