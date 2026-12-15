@@ -1,0 +1,29 @@
+# --- EPICS build products (were svn:ignore'd in .svnignore; never commit) ---
+O.*
+bin/
+db/
+dbd/
+lib/
+include/
+data/
+edl/
+envPaths
+cdCommands
+
+# --- editor / scratch ---
+*.swp
+*.swo
+.*.swp
+.*.swo
+*.bak
+*BAK.adl
+
+# --- RPM build output (build_rpm.sh writes here) ---
+rpms/
+
+# --- legacy VCS ---
+.svn/
+
+# --- local developer overrides (deliberately untracked) ---
+configure/RELEASE.local
+configure/CONFIG_SITE.local
