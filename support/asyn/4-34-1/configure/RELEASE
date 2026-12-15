@@ -1,0 +1,19 @@
+#RELEASE Location of external products
+
+-include $(TOP)/../configure/SUPPORT.$(EPICS_HOST_ARCH)
+
+EPICS_VER=R3.14.12.8
+
+#  IPAC is only necessary if support for Greensprings IP488 is required
+#  IPAC release V2-7 or later is required.
+#IPAC=/gem_sw/prod/$(EPICS_VER)/support/ipac/2-14-3
+
+
+# SEQ is required for testIPServer
+SNCSEQ=/gem_sw/prod/$(EPICS_VER)/support/seq/2-2-5-3
+
+#  EPICS_BASE 3.14.6 or later is required
+#EPICS_BASE=/corvette/usr/local/epics-devel/base-7.0.1
+EPICS_BASE=/gem_sw/epics/R3.14.12.8/base
+
+-include $(TOP)/../configure/EPICS_BASE.$(EPICS_HOST_ARCH)

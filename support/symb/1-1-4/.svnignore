@@ -1,0 +1,10 @@
+bin
+include
+lib
+dbd
+html
+db
+*.local
+O.*
+
+.*.swp
