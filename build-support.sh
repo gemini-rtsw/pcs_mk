@@ -41,6 +41,13 @@ PRODSUP="/gem_sw/prod/R3.14.12.8/support"
 # rather than edit the vendored source, which stays as production built it.
 export GEM_EPICS_RELEASE=R3.14.12.8
 
+# asyn 4-34-1's host (linux-x86_64) build compiles its VXI-11 driver from
+# .rpcl files with rpcgen. On EL9 the Sun RPC headers and symbols are no
+# longer in glibc but in libtirpc; asyn/Makefile:36 switches to them when
+# TIRPC=YES. Set it here rather than edit the vendored CONFIG_SITE. The RTEMS
+# targets are unaffected: they copy pre-generated files from vxi11/rpc/.
+export TIRPC=YES
+
 [ -d "$SUPPORT_SRC" ] || { echo "ERROR: $SUPPORT_SRC not found" >&2; exit 1; }
 
 # Build order is DERIVED from each module's configure/RELEASE rather than

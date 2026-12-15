@@ -61,6 +61,9 @@ BuildRequires: tdct
 BuildRequires: java-1.8.0-openjdk-headless
 ## The sequencer (seq 2-2-5-3) and its SNL compiler need these.
 BuildRequires: re2c bison flex
+## asyn's host build: rpcgen for the VXI-11 .rpcl files, libtirpc for the
+## Sun RPC headers that EL9 removed from glibc (TIRPC=YES in build-support.sh).
+BuildRequires: rpcgen libtirpc-devel
 BuildRequires: gcc gcc-c++ make
 
 ## No runtime Requires: everything shipped here is cross-compiled for the VME
