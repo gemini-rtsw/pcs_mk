@@ -21,7 +21,7 @@ ASYN=$(PROD_SUPP)/asyn/4-34-1
 # NOTE: std contains databases that use records defined in the calc, sscan,
 # busy, and motor modules, but it does not have build-time dependencies on those
 # modules.
-EPICS_BASE=/gem_sw/epics/$(EPICS_RELEASE)/base
+EPICS_BASE=/gem_sw/epics/R3.14.12.8/base
 -include $(TOP)/../configure/EPICS_BASE.$(EPICS_HOST_ARCH)
 
 #Capfast users may need the following definitions

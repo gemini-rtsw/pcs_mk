@@ -33,7 +33,7 @@ SNCSEQ=$(PROD_SUPP)/seq/2-2-5-3
 
 #
 # EPICS_BASE usually appears last so other apps can override stuff:
-EPICS_BASE=/gem_sw/epics/$(EPICS_RELEASE)/base
+EPICS_BASE=/gem_sw/epics/R3.14.12.8/base
 
 # Set RULES here if you want to take build rules from somewhere
 # other than EPICS_BASE:

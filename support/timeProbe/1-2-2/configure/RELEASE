@@ -28,7 +28,7 @@ GEMREC=$(PROD_SUPP)/geminiRec/4-1-11
 TIMELIB=$(PROD_SUPP)/timelib/2-1-6
 
 # EPICS_BASE usually appears last so other apps can override stuff:
-EPICS_BASE=/gem_sw/epics/$(EPICS_RELEASE)/base
+EPICS_BASE=/gem_sw/epics/R3.14.12.8/base
 
 # Set RULES here if you want to take build rules from somewhere
 # other than EPICS_BASE:
