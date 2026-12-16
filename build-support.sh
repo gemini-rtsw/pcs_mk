@@ -53,8 +53,10 @@ export TIRPC=YES
 # Build order is DERIVED from each module's configure/RELEASE rather than
 # hand-maintained: an earlier hand-written list missed that astlib needs
 # slalib, because half the modules spell the variable PROD_SUPP and the other
-# half PRODSUP. Any reference to $(VAR)/<mod>/<ver> counts as a
-# dependency, whatever the variable is called. References to modules that are
+# half PRODSUP. Any path element <mod>/<ver> (ver like 2-2-5-3) counts as a
+# dependency, whatever comes before it: asyn names seq as
+# $(EPICS_VER)/support/seq/2-2-5-3, which the earlier `$(VAR)/<mod>/<digit>`
+# pattern missed, so asyn was built before seq and failed on ipSNCServer.st. References to modules that are
 # not vendored (pmaclib's stale gemUtil/1-13 line, which nothing uses) are
 # ignored here; a real missing dependency still fails at compile time.
 build_order() {
@@ -64,7 +66,7 @@ build_order() {
         progress=0
         for m in $left; do
             deps=$(grep -hvE '^[[:space:]]*#' "$SUPPORT_SRC"/$m/*/configure/RELEASE* 2>/dev/null \
-                   | grep -oE '\)/[A-Za-z0-9_]+/[0-9]' | cut -d/ -f2 \
+                   | grep -oE '/[A-Za-z0-9_]+/[0-9]+-[0-9]+' | cut -d/ -f2 \
                    | sort -u | grep -vx "$m" || true)
             ok=1
             for d in $deps; do
