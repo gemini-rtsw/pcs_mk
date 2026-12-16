@@ -95,16 +95,20 @@ support/ and built from source as part of this package.
 # RULES.Gem/CONFIG.Gem run $(EPICS)/extensions/src/tdct (tdct-314) through it.
 # The build image's ade.sh points EPICS at the EPICS 7 tree instead.
 export EPICS=/gem_sw/epics/R3.14.12.8
+
+# Build IN PLACE at the install path, as production's gembuild did (it built
+# 3-8-2 inside /gem_sw/prod/R3.14.12.8/ioc/pcs/mk/3-8-2). The startup script's
+# `cd ${INSTALL}` is TOP, so it then names the deployed path. ag_mk instead sets
+# INSTALL_LOCATION in RELEASE.local, but this IOC's configure/RELEASE
+# (production's, unedited) does not include RELEASE.local, so that has no
+# effect here: the first build cd'd into /root/rpmbuild/BUILD.
+# Inside the build container only; nothing outside it is touched.
+mkdir -p %{instdir}
+cp -a . %{instdir}/
+cd %{instdir}
 # Stage the vendored support modules into the production paths and build them
 # in dependency order, then build the IOC itself.
 ./build-support.sh
-
-# The startup script's `cd ${INSTALL}` must name the deployed path, not this
-# BUILD dir: convertGemRelease.pl takes INSTALL_LOCATION from RELEASE.local
-# and emits -MINSTALL=<path>. make itself still installs into TOP (see ag_mk).
-mkdir -p %{instdir}
-echo "INSTALL_LOCATION = %{instdir}" > configure/RELEASE.local
-
 make
 
 %install
@@ -114,10 +118,10 @@ mkdir -p $RPM_BUILD_ROOT%{instdir} $RPM_BUILD_ROOT%{bootdir}
 
 # data/ holds the 19 aO matrices (*.mat). aoCalc.c reads them at runtime from
 # ./data/ relative to the IOC's working directory, so they must ship.
+# The tree was built in place at %{instdir} (see %%build).
 for d in bin db dbd lib data configure iocBoot; do
-    [ -d $d ] && cp -r $d $RPM_BUILD_ROOT%{instdir}/
+    [ -d %{instdir}/$d ] && cp -r %{instdir}/$d $RPM_BUILD_ROOT%{instdir}/
 done
-rm -f $RPM_BUILD_ROOT%{instdir}/configure/RELEASE.local
 
 # Every database must be complete. TDCT does not fail when it cannot resolve a
 # sub-schematic -- it writes a partial .db and exits 0. The floors are
@@ -138,6 +142,11 @@ B=$RPM_BUILD_ROOT%{instdir}/bin/RTEMS-beatnik
 test -f "$B/pcs-mk-ioc.boot"   || { echo "ERROR: no pcs-mk-ioc.boot built" >&2; exit 1; }
 test -f "$B/stpcs-mk-ioc.boot" || { echo "ERROR: no stpcs-mk-ioc.boot built" >&2; exit 1; }
 
+# The startup script must cd to the deployed path: not a versioned one, and
+# not the rpmbuild BUILD dir.
+grep -qx 'cd %{instdir}' "$B/stpcs-mk-ioc.boot" || {
+    echo "ERROR: stpcs-mk-ioc.boot does not cd to %{instdir}" >&2
+    grep -n '^cd ' "$B/stpcs-mk-ioc.boot" >&2; exit 1; }
 # The startup script must not carry a versioned path any more.
 if grep -qE '%{instdir}/[0-9]+-[0-9]+' "$B/stpcs-mk-ioc.boot"; then
     echo "ERROR: stpcs-mk-ioc.boot still has a versioned install path" >&2
