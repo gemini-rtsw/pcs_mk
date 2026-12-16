@@ -53,11 +53,14 @@ Prefix:  %{_prefix}
 ## Pinned exactly, with %{?dist}: the rpm-repo is flat, so an unversioned
 ## dependency resolves to the highest EVR and .el9 sorts above .el8.
 ## Same NVRs as ag_mk: one shared 3.14 toolchain.
-BuildRequires: epics-base-314-devel = 3.14.12.8-2.gem20190703%{?dist}
+BuildRequires: epics-base-314-devel = 3.14.12.8-3.gem20190703%{?dist}
 BuildRequires: rtems410             = 4.10-0.gem20190703%{?dist}
 ## db/ is NOT source -- it is generated from the .sch schematics by TDCT, a
 ## Java tool, at build time.
-BuildRequires: tdct
+## Production's tdct 2.17.5, NOT the EPICS 7 "tdct" 2.18.6: from the same
+## schematics 2.18.6 writes different databases (dropped sub-sheets, extra PP
+## links). RULES.Gem finds it through EPICS, set in %build.
+BuildRequires: tdct-314 = 2.17.5-0.gem20190703%{?dist}
 BuildRequires: java-1.8.0-openjdk-headless
 ## The sequencer (seq 2-2-5-3) and its SNL compiler need these.
 BuildRequires: re2c bison flex
@@ -88,6 +91,10 @@ support/ and built from source as part of this package.
 %setup -q
 
 %build
+# Production's 3.14 build hosts set EPICS=/gem_sw/epics/R3.14.12.8; the Gemini
+# RULES.Gem/CONFIG.Gem run $(EPICS)/extensions/src/tdct (tdct-314) through it.
+# The build image's ade.sh points EPICS at the EPICS 7 tree instead.
+export EPICS=/gem_sw/epics/R3.14.12.8
 # Stage the vendored support modules into the production paths and build them
 # in dependency order, then build the IOC itself.
 ./build-support.sh

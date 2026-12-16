@@ -41,6 +41,13 @@ PRODSUP="/gem_sw/prod/R3.14.12.8/support"
 # rather than edit the vendored source, which stays as production built it.
 export GEM_EPICS_RELEASE=R3.14.12.8
 
+# Same for EPICS: production's build hosts set it to the 3.14 tree, and
+# RULES.Gem runs TDCT as $(EPICS)/extensions/src/tdct/tdct.jar (the tdct-314
+# RPM, production's 2.17.5). The build image's ade.sh points it at the EPICS 7
+# tree, whose tdct 2.18.6 writes different databases. Support modules with
+# schematics (xycom) need it; the spec sets it again for the IOC's own make.
+export EPICS=/gem_sw/epics/R3.14.12.8
+
 # asyn 4-34-1's host (linux-x86_64) build compiles its VXI-11 driver from
 # .rpcl files with rpcgen. On EL9 the Sun RPC headers and symbols are no
 # longer in glibc but in libtirpc; asyn/Makefile:36 switches to them when
