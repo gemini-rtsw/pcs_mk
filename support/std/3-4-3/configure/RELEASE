@@ -1,0 +1,29 @@
+#RELEASE Location of external products
+# Run "gnumake clean uninstall install" in the application
+# top directory each time this file is changed.
+
+EPICS_RELEASE=R3.14.12.8
+
+PROD_SUPP=/gem_sw/prod/$(EPICS_RELEASE)/support
+WORK_SUPP=/gem_sw/work/$(EPICS_RELEASE)/support
+
+TEMPLATE_TOP=$(EPICS_BASE)/templates/makeBaseApp/top
+
+-include $(TOP)/../configure/SUPPORT.$(EPICS_HOST_ARCH)
+
+#If using the sequencer, point SNCSEQ at its top directory:
+SNCSEQ=$(PROD_SUPP)/seq/2-2-5-3
+
+# For serial support
+ASYN=$(PROD_SUPP)/asyn/4-34-1
+
+
+# NOTE: std contains databases that use records defined in the calc, sscan,
+# busy, and motor modules, but it does not have build-time dependencies on those
+# modules.
+EPICS_BASE=/gem_sw/epics/R3.14.12.8/base
+-include $(TOP)/../configure/EPICS_BASE.$(EPICS_HOST_ARCH)
+
+#Capfast users may need the following definitions
+#CAPFAST_TEMPLATES=
+#SCH2EDIF_PATH=
